@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Health Relay</title>
-<meta name="description" content="Health Relay is an iPhone app that turns the Apple Health data you choose into a plain text report in your own Google Drive or Gmail.">
+<meta name="description" content="Health Relay is an iPhone app that turns the health data you choose from Apple Health into a plain text report in your own Google Drive or Gmail.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -18,9 +18,9 @@
 <section>
 <h2>What it does</h2>
 <ul>
-<li>Reads the Apple Health data you allow, such as steps, heart rate and workouts. It never writes to Health.</li>
+<li>Reads the health data you allow from Apple Health, such as steps, heart rate and workouts. It never writes to Health.</li>
 <li>Makes one report with the last 30 days, monthly figures for 12 months and your profile, such as age and height.</li>
-<li>Updates in the background after you unlock your iPhone, when there is new data. iOS decides the exact time.</li>
+<li>Updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</li>
 </ul>
 </section>
 
@@ -28,8 +28,8 @@
 <h2>Why it asks for your Google account</h2>
 <p>You pick one place for the report:</p>
 <ul>
-<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for permission to create and update its own file (<code>drive.file</code>). It can't see anything else in your Google Drive.</li>
-<li><strong>Gmail.</strong> The app sends the report from your address to yourself, about once a day, with an app password you create.</li>
+<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for access to files it makes itself (<code>drive.file</code>), and uses it to create and update one file. It can't see anything else in your Google Drive. It shows you which Google account the report goes to.</li>
+<li><strong>Gmail.</strong> The app sends the report from your address to yourself, about once a day, with an app password you create. An app password gives access to your mailbox, but the app only uses it to send this email.</li>
 </ul>
 </section>
 
@@ -54,7 +54,7 @@
 <ul>
 <li>读取你允许的“健康”数据，比如步数、心率和体能训练。不会往“健康”里写任何东西。</li>
 <li>生成一份日报，包含最近 30 天的数据、12 个月的每月数据，以及年龄、身高等个人资料。</li>
-<li>解锁 iPhone 后，有新数据时在后台更新。具体时间由 iOS 决定。</li>
+<li>打开 App 时会更新；解锁 iPhone 后有新数据时，也会在后台更新。具体时间由 iOS 决定。</li>
 </ul>
 </section>
 
@@ -62,8 +62,8 @@
 <h2>为什么需要你的 Google 账号</h2>
 <p>日报送到哪里，由你选一个：</p>
 <ul>
-<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请创建和更新它自己那个文件的权限（<code>drive.file</code>），看不到你云端硬盘里的其他内容。</li>
-<li><strong>Gmail。</strong>App 用你创建的应用专用密码，从你的地址把日报发给你自己，大约每天一封。</li>
+<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请访问它自己创建的文件（<code>drive.file</code>），用来创建和更新一个文件，看不到你云端硬盘里的其他内容。App 会显示日报送到了哪个 Google 账号。</li>
+<li><strong>Gmail。</strong>App 用你创建的应用专用密码，从你的地址把日报发给你自己，大约每天一封。应用专用密码可以访问你的邮箱，但 App 只用它来发这封邮件。</li>
 </ul>
 </section>
 
@@ -80,6 +80,7 @@
 
 <footer>
 <p>Apple Health and iPhone are trademarks of Apple Inc. Google Drive and Gmail are trademarks of Google LLC. Health Relay is not affiliated with or endorsed by Apple or Google.</p>
+<p lang="zh-Hans">Apple Health 和 iPhone 是 Apple Inc. 的商标，Google Drive 和 Gmail 是 Google LLC 的商标。Health Relay 与 Apple 和 Google 没有关联，也未获得它们的认可。</p>
 </footer>
 </main>
 </body>
