@@ -22,7 +22,7 @@
 <li><strong>Get it:</strong> App Store, for example <a href="https://apps.apple.com/gb/app/id6853099729">UK</a>, <a href="https://apps.apple.com/ca/app/id6853099729">Canada</a>, <a href="https://apps.apple.com/au/app/id6853099729">Australia</a>, <a href="https://apps.apple.com/de/app/id6853099729">Germany</a>, <a href="https://apps.apple.com/fr/app/id6853099729">France</a>, <a href="https://apps.apple.com/jp/app/id6853099729">Japan</a>. Sold in 168 countries and regions. Not sold in the US, mainland China, Hong Kong, Macau, Taiwan, Russia or Turkey.</li>
 <li><strong>Price:</strong> saving and sending is free for 30 days, then US$0.99 or your local price, once. No subscription.</li>
 <li><strong>Needs:</strong> an iPhone with iOS 18 or later and a Google account. The app is in 31 languages.</li>
-<li><strong>Makes:</strong> one text file or email with the last 7 days in plain words, then the last 30 days and 12 months as JSON.</li>
+<li><strong>Makes:</strong> one text file or email with the last 7 days in plain words, then the last 30 days and 12 months as JSON. In Google Drive you can choose a folder instead: an overview and one text file for every month, up to 10 years back.</li>
 <li><strong>Doesn't do:</strong> CSV or GPX files, Google Sheets, or sending at a fixed time.</li>
 <li><strong>AI:</strong> none in the app, and it sends nothing to an AI service. You can ask an assistant you use to read your report. <a href="read-apple-health-with-ai.html">How that works outside the US</a> (also in <a href="read-apple-health-with-ai-ja.html" lang="ja">日本語</a> and <a href="read-apple-health-with-ai-de.html" lang="de">Deutsch</a>).</li>
 </ul>
@@ -33,6 +33,7 @@
 <ul>
 <li>Reads the health data you allow from Apple Health, such as steps, heart rate and workouts. It never writes to Health.</li>
 <li>Makes one report with the last 30 days, monthly figures for 12 months and your profile, such as age and height.</li>
+<li>Keeps a folder in Google Drive instead, if you choose it. It has an overview and one file for every month with data, and each month file lists every day of that month. The files stay there until you delete them. Earlier months are added while the app is open.</li>
 <li>Updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</li>
 </ul>
 </section>
@@ -41,7 +42,7 @@
 <h2>Why it asks for your Google account</h2>
 <p>You pick one place for the report:</p>
 <ul>
-<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for access to files it makes itself (<code>drive.file</code>), and uses it to create and update one file. It can't see anything else in your Google Drive. It shows you which Google account the report goes to.</li>
+<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for access to files it makes itself (<code>drive.file</code>), and uses it to create and update one file or, if you choose it, a folder with one file for every month. It can't see anything else in your Google Drive. It shows you which Google account the report goes to.</li>
 <li><strong>Gmail.</strong> The app sends the report from your address to yourself, about once a day, with an app password you create. An app password gives access to your mailbox, but the app only uses it to send this email.</li>
 </ul>
 </section>
@@ -68,7 +69,7 @@
 <li><strong>下载：</strong>App Store，例如<a href="https://apps.apple.com/jp/app/id6853099729">日本</a>、<a href="https://apps.apple.com/sg/app/id6853099729">新加坡</a>、<a href="https://apps.apple.com/my/app/id6853099729">马来西亚</a>、<a href="https://apps.apple.com/ca/app/id6853099729">加拿大</a>、<a href="https://apps.apple.com/au/app/id6853099729">澳大利亚</a>、<a href="https://apps.apple.com/gb/app/id6853099729">英国</a>。在 168 个国家和地区销售，不在美国、中国大陆、香港、澳门、台湾、俄罗斯和土耳其销售。</li>
 <li><strong>价格：</strong>免费保存和发送 30 天，之后一次性付 0.99 美元或当地价格。没有订阅。</li>
 <li><strong>需要：</strong>iOS 18 或更高版本的 iPhone，以及一个 Google 账号。App 有 31 种语言。</li>
-<li><strong>生成：</strong>一个文本文件或一封邮件，先用文字写最近 7 天，再用 JSON 列出最近 30 天和 12 个月的数据。</li>
+<li><strong>生成：</strong>一个文本文件或一封邮件，先用文字写最近 7 天，再用 JSON 列出最近 30 天和 12 个月的数据。在 Google 云端硬盘里也可以改用文件夹：一份概览，加上每个月一个文本文件，最多往回 10 年。</li>
 <li><strong>做不到：</strong>CSV 或 GPX 文件、Google 表格、在固定时间发送。</li>
 <li><strong>AI：</strong>App 里没有 AI，也不会把任何内容发给 AI 服务。你可以让自己在用的助手来读这份日报。</li>
 </ul>
@@ -79,6 +80,7 @@
 <ul>
 <li>读取你允许的“健康”数据，比如步数、心率和体能训练。不会往“健康”里写任何东西。</li>
 <li>生成一份日报，包含最近 30 天的数据、12 个月的每月数据，以及年龄、身高等个人资料。</li>
+<li>你也可以选择在 Google 云端硬盘里改用文件夹。里面有一份概览，有数据的每个月各有一个文件，列出那个月的每一天。这些文件会一直保留，直到你删除。更早的月份会在 App 打开时补上。</li>
 <li>打开 App 时会更新；解锁 iPhone 后有新数据时，也会在后台更新。具体时间由 iOS 决定。</li>
 </ul>
 </section>
@@ -87,7 +89,7 @@
 <h2>为什么需要你的 Google 账号</h2>
 <p>日报送到哪里，由你选一个：</p>
 <ul>
-<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请访问它自己创建的文件（<code>drive.file</code>），用来创建和更新一个文件，看不到你云端硬盘里的其他内容。App 会显示日报送到了哪个 Google 账号。</li>
+<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请访问它自己创建的文件（<code>drive.file</code>），用来创建和更新一个文件；如果你选择文件夹，就是一个文件夹和里面每个月的文件。它看不到你云端硬盘里的其他内容。App 会显示日报送到了哪个 Google 账号。</li>
 <li><strong>Gmail。</strong>App 用你创建的应用专用密码，从你的地址把日报发给你自己，大约每天一封。应用专用密码可以访问你的邮箱，但 App 只用它来发这封邮件。</li>
 </ul>
 </section>

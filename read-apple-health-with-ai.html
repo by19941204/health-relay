@@ -52,19 +52,22 @@
 
 <section>
 <h2>Way 2: a report that updates itself</h2>
-<p><a href="index.html">HealthSend</a> reads the health data you allow and saves one text file to your own Google Drive, or emails it to you from your own Gmail about once a day. The app sends nothing to an AI service. You decide who reads the file.</p>
+<p><a href="index.html">HealthSend</a> reads the health data you allow and saves a text report to your own Google Drive, or emails it to you from your own Gmail about once a day. In Google Drive it is one file or, if you choose it, a folder with an overview and one file for every month. The app sends nothing to an AI service. You decide who reads the report.</p>
 <ol>
 <li>Install the app and choose what it may read.</li>
 <li>Connect Google Drive or Gmail. You need a Google account. Gmail also needs 2-Step Verification and an app password.</li>
-<li>Ask your assistant to read the file called "Health report.txt".</li>
+<li>Ask your assistant to read the file called "Health report.txt". In the folder, this is the overview.</li>
 </ol>
-<p>The file has the last 7 days in plain words, then the last 30 days and monthly figures for 12 months as JSON. It updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</p>
+<p>The single file and the email have the last 7 days in plain words, then the last 30 days and monthly figures for 12 months as JSON.</p>
+<p>In the folder, the overview has recent days, comparisons with the same dates in the two years before, and figures for years and months. A file such as "Health report 2026-12.txt" lists every day of that month. The folder goes back up to 10 years, as far as the app can read data in Health. Earlier months are added only while the app is open.</p>
+<p>The report updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</p>
 </section>
 
 <section>
 <h2>How each assistant can read the file</h2>
+<p>If you keep the folder, start with the overview. It explains the numbers and says how the month files are named. An assistant may not find the month files by itself. Then give it the link to the month it needs, or attach that file.</p>
 <h3>Claude</h3>
-<p>Connect Google Drive in Claude's settings. Anthropic offers this connection on every plan. Then ask Claude to read the file. Give it both the name and the link from Google Drive, because someone else could share a file with the same name. The file picker doesn't help here: it shows only Google Docs, Sheets and Slides. I tested the connection with a report from HealthSend on 28 December 2026 in Japan, and Claude could read it. I haven't tested it in other countries.</p>
+<p>Connect Google Drive in Claude's settings. Anthropic offers this connection on every plan. Then ask Claude to read the file. Give it both the name and the link from Google Drive, because someone else could share a file with the same name. The file picker doesn't help here: it shows only Google Docs, Sheets and Slides. I tested the connection with a single report file from HealthSend on 28 December 2026 in Japan, and Claude could read it. I haven't tested it in other countries.</p>
 <h3>ChatGPT</h3>
 <p>Download the report from Google Drive and attach it to your chat. OpenAI lists TXT among the file types you can upload. For its Google Drive connection, OpenAI names only Docs, Sheets and Slides, so I can't promise that it finds a text file.</p>
 <h3>Gemini</h3>
@@ -78,12 +81,12 @@
 <p>I made HealthSend, so read this table with that in mind. The other apps do things mine doesn't. Their prices are from the UK App Store on 28 December 2026 and can differ in your country.</p>
 <div class="wide"><table>
 <tr><th>App</th><th>Good for</th><th>Automatic export costs</th></tr>
-<tr><td>HealthSend</td><td>One simple report in Google Drive or Gmail, in 31 languages. iOS 18 or later. No CSV, no choice of time, not sold in the US.</td><td>Free for 30 days, then US$0.99 or your local price, once</td></tr>
+<tr><td>HealthSend</td><td>One simple report in Google Drive or Gmail, or a Google Drive folder with one file for every month, in 31 languages. iOS 18 or later. No CSV, no choice of time, not sold in the US.</td><td>Free for 30 days, then US$0.99 or your local price, once</td></tr>
 <tr><td><a href="https://apps.apple.com/gb/app/id1115567069">Health Auto Export</a></td><td>Many formats and destinations: CSV, JSON, GPX, Dropbox, Home Assistant and more</td><td>£1.99 a month, £6.99 a year or £24.99 once</td></tr>
 <tr><td><a href="https://apps.apple.com/gb/app/id6784185201">MetricBridge</a></td><td>A Google Doc and a Google Sheet that stay up to date, and an MCP server</td><td>£24.99 once after 7 days</td></tr>
 <tr><td><a href="https://apps.apple.com/gb/app/id6774078775">Health Share App</a></td><td>Free sync to Google Drive. English only, needs iOS 26.5 or later.</td><td>Free</td></tr>
 </table></div>
-<p>Choose another app if you need CSV or GPX files, a fixed schedule, every single measurement, or more than 12 months of history.</p>
+<p>Choose another app if you need CSV or GPX files, a fixed schedule, every single measurement, or a longer history. HealthSend goes back up to 10 years with the folder, and 12 months with one file or Gmail.</p>
 </section>
 
 <section>
@@ -91,11 +94,11 @@
 <ol>
 <li><strong>On your iPhone.</strong> You choose what HealthSend may read. It only reads, and never writes to the Health app.</li>
 <li><strong>From your iPhone to your Google account.</strong> The report goes there directly. I have no server and never receive your health data. The app has no ads and no analytics.</li>
-<li><strong>In your Google account.</strong> Google stores the file or email under its own privacy policy. In Google Drive, HealthSend can reach only the files it made itself. Gmail is different: an app password gives access to the whole mailbox. HealthSend uses it only to send you the report. If that is too much for you, choose Google Drive.</li>
+<li><strong>In your Google account.</strong> Google stores the file or email under its own privacy policy. In Google Drive, HealthSend can reach only the files and the folder it made itself. Gmail is different: an app password gives access to the whole mailbox. HealthSend uses it only to send you the report. If that is too much for you, choose Google Drive.</li>
 <li><strong>When you ask an assistant to read it.</strong> The company behind the assistant receives the content under its own terms. Look at its settings for chat history and training before you share health data.</li>
 </ol>
-<p>The report contains everything you allow that has data. That can include sleep, cycle or mood. Allow only what Google and your assistant may see.</p>
-<p>You can stop at any time: disconnect in HealthSend's settings, and the app sends no more reports. Reports that are already in your Google account stay there until you delete them. A Gmail app password keeps working until you delete it at Google. The <a href="privacy.html">privacy policy</a> has the details.</p>
+<p>The report contains everything you allow that has data. That can include sleep, cycle or mood. With the folder, it can go back up to 10 years, and if you share the folder, you share everything in it. Items you turn off later stay in the months already saved. Allow only what Google and your assistant may see.</p>
+<p>You can stop at any time: disconnect in HealthSend's settings, and the app sends no more reports. Reports and month files that are already in your Google account stay there until you delete them. A Gmail app password keeps working until you delete it at Google. The <a href="privacy.html">privacy policy</a> has the details.</p>
 </section>
 
 <section>

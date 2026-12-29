@@ -52,19 +52,22 @@
 
 <section>
 <h2>Weg 2: ein Bericht, der sich selbst aktualisiert</h2>
-<p><a href="index.html">HealthSend</a> liest die Gesundheitsdaten, die Sie freigeben, und sichert eine Textdatei in Ihrem eigenen Google Drive. Oder die App schickt Ihnen den Bericht etwa einmal am Tag von Ihrer eigenen Gmail-Adresse. An KI-Dienste sendet sie nichts. Wer die Datei liest, entscheiden Sie.</p>
+<p><a href="index.html">HealthSend</a> liest die Gesundheitsdaten, die Sie freigeben, und sichert einen Bericht als Text in Ihrem eigenen Google Drive. Das ist eine einzelne Datei oder, wenn Sie das auswählen, ein Ordner mit einer Übersicht und einer Datei für jeden Monat. Oder die App schickt Ihnen den Bericht etwa einmal am Tag von Ihrer eigenen Gmail-Adresse. An KI-Dienste sendet sie nichts. Wer den Bericht liest, entscheiden Sie.</p>
 <ol>
 <li>Installieren Sie die App und wählen Sie, was sie lesen darf.</li>
 <li>Verbinden Sie Google Drive oder Gmail. Sie brauchen dafür ein Google-Konto, für Gmail außerdem die Bestätigung in zwei Schritten und ein App-Passwort.</li>
-<li>Bitten Sie Ihren Assistenten, die Datei „Gesundheitsbericht.txt“ zu lesen.</li>
+<li>Bitten Sie Ihren Assistenten, die Datei „Gesundheitsbericht.txt“ zu lesen. Im Ordner ist das die Übersicht.</li>
 </ol>
-<p>In der Datei stehen zuerst die letzten 7 Tage in einfachen Worten, danach die letzten 30 Tage und Monatswerte für 12 Monate als JSON. Sie wird aktualisiert, wenn Sie die App öffnen, und im Hintergrund, nachdem Sie Ihr iPhone entsperrt haben und neue Daten da sind. Den genauen Zeitpunkt bestimmt iOS.</p>
+<p>In der einzelnen Datei und in der E-Mail stehen zuerst die letzten 7 Tage in einfachen Worten, danach die letzten 30 Tage und Monatswerte für 12 Monate als JSON.</p>
+<p>Im Ordner enthält die Übersicht die letzten Tage, Vergleiche mit denselben Tagen der beiden Vorjahre sowie Jahres- und Monatswerte. Eine Datei wie „Gesundheitsbericht 2026-12.txt“ führt jeden Tag dieses Monats auf. Der Ordner reicht bis zu 10 Jahre zurück, soweit die App in der Health-App Daten lesen kann. Frühere Monate ergänzt sie nur, solange sie geöffnet ist.</p>
+<p>Der Bericht wird aktualisiert, wenn Sie die App öffnen, und im Hintergrund, nachdem Sie Ihr iPhone entsperrt haben und neue Daten da sind. Den genauen Zeitpunkt bestimmt iOS.</p>
 </section>
 
 <section>
 <h2>So kann der Assistent die Datei lesen</h2>
+<p>Wenn Sie den Ordner verwenden, beginnen Sie mit der Übersicht. Sie erklärt die Zahlen und sagt, wie die Monatsdateien heißen. Es kann sein, dass ein Assistent die Monatsdateien nicht von selbst findet. Geben Sie ihm dann den Link zum passenden Monat oder hängen Sie die Datei an.</p>
 <h3>Claude</h3>
-<p>Verbinden Sie Google Drive in den Einstellungen von Claude. Anthropic bietet diese Verbindung in allen Tarifen an. Bitten Sie Claude dann, die Datei zu lesen. Geben Sie den Namen und den Link aus Google Drive an, denn jemand anderes könnte eine Datei mit demselben Namen für Sie freigeben. Über die Dateiauswahl geht es nicht, sie zeigt nur Google Docs, Sheets und Slides. Getestet am 28. Dezember 2026 in Japan mit einem Bericht aus HealthSend: Claude konnte ihn lesen. In anderen Ländern ist es nicht getestet.</p>
+<p>Verbinden Sie Google Drive in den Einstellungen von Claude. Anthropic bietet diese Verbindung in allen Tarifen an. Bitten Sie Claude dann, die Datei zu lesen. Geben Sie den Namen und den Link aus Google Drive an, denn jemand anderes könnte eine Datei mit demselben Namen für Sie freigeben. Über die Dateiauswahl geht es nicht, sie zeigt nur Google Docs, Sheets und Slides. Getestet am 28. Dezember 2026 in Japan mit einer einzelnen Berichtsdatei aus HealthSend: Claude konnte sie lesen. In anderen Ländern ist es nicht getestet.</p>
 <h3>ChatGPT</h3>
 <p>Laden Sie den Bericht aus Google Drive herunter und hängen Sie ihn an Ihren Chat an. OpenAI nennt TXT unter den Dateitypen, die Sie hochladen können. Bei der Verbindung mit Google Drive nennt OpenAI nur Docs, Sheets und Slides. Ich kann deshalb nicht versprechen, dass ChatGPT dort eine Textdatei findet.</p>
 <h3>Gemini</h3>
@@ -78,12 +81,12 @@
 <p>HealthSend ist meine eigene App. Behalten Sie das bei dieser Tabelle bitte im Kopf. Die anderen Apps können einiges, was meine nicht kann. Ihre Preise stammen aus dem deutschen App Store vom 28. Dezember 2026 und können in Österreich und der Schweiz abweichen.</p>
 <div class="wide"><table>
 <tr><th>App</th><th>Gut geeignet für</th><th>Kosten für den automatischen Export</th></tr>
-<tr><td>HealthSend</td><td>Einen einfachen Bericht in Google Drive oder Gmail, in 31 Sprachen. Ab iOS 18. Kein CSV, keine Wahl der Uhrzeit, in den USA nicht erhältlich.</td><td>30 Tage kostenlos, danach einmalig 0,99 US-Dollar oder der Preis in Ihrem Land</td></tr>
+<tr><td>HealthSend</td><td>Einen einfachen Bericht in Google Drive oder Gmail oder einen Ordner in Google Drive mit einer Datei für jeden Monat, in 31 Sprachen. Ab iOS 18. Kein CSV, keine Wahl der Uhrzeit, in den USA nicht erhältlich.</td><td>30 Tage kostenlos, danach einmalig 0,99 US-Dollar oder der Preis in Ihrem Land</td></tr>
 <tr><td><a href="https://apps.apple.com/de/app/id1115567069">Health Auto Export</a></td><td>Viele Formate und Ziele: CSV, JSON, GPX, Dropbox, Home Assistant und mehr</td><td>1,99 € im Monat, 7,99 € im Jahr oder einmalig 29,99 €</td></tr>
 <tr><td><a href="https://apps.apple.com/de/app/id6784185201">MetricBridge</a></td><td>Ein Google-Dokument und eine Google-Tabelle, die aktuell bleiben, dazu ein MCP-Server</td><td>Nach 7 Tagen einmalig 29,99 €</td></tr>
 <tr><td><a href="https://apps.apple.com/de/app/id6774078775">Health Share App</a></td><td>Kostenlose Synchronisierung mit Google Drive. Nur auf Englisch, ab iOS 26.5.</td><td>Kostenlos</td></tr>
 </table></div>
-<p>Nehmen Sie eine andere App, wenn Sie CSV- oder GPX-Dateien, feste Uhrzeiten, jeden einzelnen Messwert oder mehr als 12 Monate Verlauf brauchen.</p>
+<p>Nehmen Sie eine andere App, wenn Sie CSV- oder GPX-Dateien, feste Uhrzeiten, jeden einzelnen Messwert oder einen längeren Verlauf brauchen. HealthSend reicht mit dem Ordner bis zu 10 Jahre zurück, mit einer einzelnen Datei oder Gmail 12 Monate.</p>
 </section>
 
 <section>
@@ -92,11 +95,11 @@
 <ol>
 <li><strong>Auf Ihrem iPhone.</strong> Sie legen fest, welche Daten HealthSend lesen darf. Die App liest nur und schreibt nie etwas in die Health-App.</li>
 <li><strong>Von Ihrem iPhone in Ihr Google-Konto.</strong> Der Bericht geht direkt dorthin. Ich betreibe keinen Server und bekomme Ihre Gesundheitsdaten nie. In der App gibt es keine Werbung und keine Analysedienste.</li>
-<li><strong>In Ihrem Google-Konto.</strong> Google speichert die Datei oder E-Mail nach der eigenen Datenschutzerklärung. In Google Drive hat HealthSend nur Zugriff auf Dateien, die die App selbst angelegt hat. Bei Gmail ist das anders: Ein App-Passwort gibt Zugriff auf das ganze Postfach. HealthSend verwendet es nur, um Ihnen den Bericht zu senden. Wenn Ihnen das zu weit geht, wählen Sie Google Drive.</li>
+<li><strong>In Ihrem Google-Konto.</strong> Google speichert die Datei oder E-Mail nach der eigenen Datenschutzerklärung. In Google Drive hat HealthSend nur Zugriff auf die Dateien und den Ordner, die die App selbst angelegt hat. Bei Gmail ist das anders: Ein App-Passwort gibt Zugriff auf das ganze Postfach. HealthSend verwendet es nur, um Ihnen den Bericht zu senden. Wenn Ihnen das zu weit geht, wählen Sie Google Drive.</li>
 <li><strong>Wenn ein Assistent den Bericht liest.</strong> Dann erhält der Anbieter des Assistenten den Inhalt, und es gelten dessen Bedingungen. Prüfen Sie dort die Einstellungen für Chatverlauf und Training, bevor Sie Gesundheitsdaten weitergeben.</li>
 </ol>
-<p>Im Bericht steht alles, was Sie freigeben und wofür es Daten gibt. Das können auch Angaben zu Schlaf, Zyklus oder Gemütszustand sein. Geben Sie nur frei, was Google und Ihr Assistent sehen dürfen.</p>
-<p>Sie können jederzeit aufhören: Trennen Sie die Verbindung in den Einstellungen von HealthSend, dann sendet die App keine Berichte mehr. Vorhandene Berichte bleiben in Ihrem Google-Konto, bis Sie sie dort löschen. Ein App-Passwort für Gmail gilt weiter, bis Sie es bei Google löschen. Mehr dazu steht in der <a href="privacy.html">Datenschutzerklärung</a> (auf Englisch).</p>
+<p>Im Bericht steht alles, was Sie freigeben und wofür es Daten gibt. Das können auch Angaben zu Schlaf, Zyklus oder Gemütszustand sein. Mit dem Ordner kann das bis zu 10 Jahre zurückreichen, und wenn Sie den Ordner mit anderen teilen, teilen Sie alles darin. Was Sie später in der Health-App ausschalten, bleibt in den bereits gesicherten Monaten. Geben Sie nur frei, was Google und Ihr Assistent sehen dürfen.</p>
+<p>Sie können jederzeit aufhören: Trennen Sie die Verbindung in den Einstellungen von HealthSend, dann sendet die App keine Berichte mehr. Vorhandene Berichte und Monatsdateien bleiben in Ihrem Google-Konto, bis Sie sie dort löschen. Ein App-Passwort für Gmail gilt weiter, bis Sie es bei Google löschen. Mehr dazu steht in der <a href="privacy.html">Datenschutzerklärung</a> (auf Englisch).</p>
 </section>
 
 <section>
