@@ -64,8 +64,8 @@
 <h2>Google user data</h2>
 <ul>
 <li><strong>Access:</strong> for Google Drive, the app asks only for the <code>drive.file</code> permission. It can create, find, update and move only the files and the folder it made. If you keep one file, it uses this only for that file. If you choose the folder, it moves the report into the folder once. With Google Drive, the app can't see your other files or your contacts and doesn't ask for your name. For Gmail, an app password gives access to your mailbox, but the app only uses it to sign in and send the report to you. It never reads your emails.</li>
-<li><strong>Use:</strong> only to save your report. From Google, the app gets a sign-in token, the permission you granted, the IDs and names of the files and the folder it made, which folder its report is in, whether they are in the trash and belong to you, the labels it put on them itself, such as the month and the number of values in a month file, the email address of the Google account that owns the report, and error messages, for example that your storage is full. For Gmail, it uses the address and app password you type in, only to send the email to yourself. The app shows you the email address so that you can see where your data goes. None of this is used for ads, or to develop, improve or train AI models.</li>
-<li><strong>Storage and protection:</strong> the sign-in token or app password is kept in the iPhone's keychain, on that device only. The IDs and names of the app's files and folder and the email address of your Google account are kept in the app's settings. With the folder, the settings also keep a list of the months saved, with the number of values and a checksum for each file, but no health values. All of these are deleted from the iPhone when you disconnect.</li>
+<li><strong>Use:</strong> only to save your report. From Google, the app gets a sign-in token, the permission you granted, the IDs and names of the files and the folder it made, which folder its report is in, whether they are in the trash and belong to you, the labels it put on them itself, such as the month, the number of values and the time zone of a month file, the email address of the Google account that owns the report, and error messages, for example that your storage is full. For Gmail, it uses the address and app password you type in, only to send the email to yourself. The app shows you the email address so that you can see where your data goes. None of this is used for ads, or to develop, improve or train AI models.</li>
+<li><strong>Storage and protection:</strong> the sign-in token or app password is kept in the iPhone's keychain, on that device only. The IDs and names of the app's files and folder and the email address of your Google account are kept in the app's settings. With the folder, the settings also keep a list of the months saved, with the number of values, the time zone and a checksum for each file, but no health values. All of these are deleted from the iPhone when you disconnect. If Google ended the sign-in and you connect again, the app first asks Google Drive for the folder it made. If the folder is there, the app goes on with it. If not, this may be another account, so the app deletes the stored list, IDs and figures and asks you again before it keeps a folder.</li>
 <li><strong>Sharing:</strong> none. Google user data is never sold or given to anyone, including the developer.</li>
 </ul>
 <p>For Google Drive, Google shows the developer usage totals, such as how many sign-ins and requests there were and how many failed. They contain no Health data and don't say who you are.</p>
@@ -80,7 +80,7 @@
 
 <section>
 <h2>What stays on your iPhone, and for how long</h2>
-<p>The monthly figures from the last report are kept in the app until you disconnect or delete the app. With the folder, the app keeps the monthly figures of all months it has read, the daily figures of about the last two years, and which device models recorded data on which dates. It needs them to compare years without reading everything again. Figures of items you turn off in Health later can stay there too, but the app leaves them out when it writes a new overview. All of these are encrypted while the iPhone is locked and left out of iCloud backups. They stay until you disconnect or delete the app, also if you go back to one file.</p>
+<p>The monthly figures from the last report are kept in the app until you disconnect or delete the app. With the folder, the app keeps the monthly figures of all months it has read, the daily figures of about the last two years, and which device models recorded data on which dates. It needs them to compare years without reading everything again. Figures of items you turn off in Health later can stay there too, but the app leaves them out when it writes a new overview. If you later allow only recent days in Health, the app can't tell this from missing data. The overview then keeps the older monthly figures it already has. All of these are encrypted while the iPhone is locked and left out of iCloud backups. They stay until you go back to one file, disconnect or delete the app. If you go back to one file, the app deletes the daily figures, the figures of all months and the device models from the iPhone at once. After that it keeps only the monthly figures from the last report.</p>
 <p>Your email address, the IDs and names of the app's files and folder, and the app's settings hold no Health data and can be part of a backup.</p>
 </section>
 
@@ -177,8 +177,8 @@
 <h2>Google 用户数据</h2>
 <ul>
 <li><strong>访问：</strong>对于 Google 云端硬盘，App 只申请 <code>drive.file</code> 权限，只能创建、查找、更新和移动它自己建的文件和文件夹。只用一个文件时，这个权限只用在那个文件上。选择文件夹时，App 只会把日报移进文件夹一次。使用 Google 云端硬盘时，App 看不到你的其他文件和通讯录，也不会索取你的姓名。对于 Gmail，应用专用密码可以访问你的邮箱，但 App 只用它登录并把日报发给你，从不读取你的邮件。</li>
-<li><strong>用途：</strong>只用来保存你的日报。App 从 Google 得到的只有登录令牌、你授予的权限、它自己建的文件和文件夹的编号和名称、日报在哪个文件夹里、它们是否在回收站里、是否属于你、App 自己加在上面的标记（例如月份文件是哪个月、有多少个数），日报所在 Google 账号的邮箱地址，以及错误信息（例如存储空间已满）。对于 Gmail，你填写的地址和应用专用密码只用来把邮件发给你自己。App 会把邮箱地址显示给你看，让你知道数据送到了哪里。这些数据不用于广告，也不用于开发、改进或训练 AI 模型。</li>
-<li><strong>保存和保护：</strong>登录令牌或应用专用密码保存在这台 iPhone 的钥匙串里，不会转移到其他设备。App 建的文件和文件夹的编号和名称，以及你的 Google 账号邮箱地址，保存在 App 的设置里。使用文件夹时，设置里还有一份已保存月份的清单，记着每个文件有多少个数和一个校验码，但没有健康数值。断开连接后，这些都会从 iPhone 上删除。</li>
+<li><strong>用途：</strong>只用来保存你的日报。App 从 Google 得到的只有登录令牌、你授予的权限、它自己建的文件和文件夹的编号和名称、日报在哪个文件夹里、它们是否在回收站里、是否属于你、App 自己加在上面的标记（例如月份文件是哪个月、有多少个数、用的是哪个时区），日报所在 Google 账号的邮箱地址，以及错误信息（例如存储空间已满）。对于 Gmail，你填写的地址和应用专用密码只用来把邮件发给你自己。App 会把邮箱地址显示给你看，让你知道数据送到了哪里。这些数据不用于广告，也不用于开发、改进或训练 AI 模型。</li>
+<li><strong>保存和保护：</strong>登录令牌或应用专用密码保存在这台 iPhone 的钥匙串里，不会转移到其他设备。App 建的文件和文件夹的编号和名称，以及你的 Google 账号邮箱地址，保存在 App 的设置里。使用文件夹时，设置里还有一份已保存月份的清单，记着每个文件有多少个数、哪个时区和一个校验码，但没有健康数值。断开连接后，这些都会从 iPhone 上删除。如果登录被 Google 结束，你又重新连接，App 会先向 Google 云端硬盘查询它建的文件夹。文件夹还在，就接着用。不在的话，可能换了账号，App 会删除保存的清单、编号和数据，并在使用文件夹之前再问你一次。</li>
 <li><strong>分享：</strong>不分享。Google 用户数据不会出售，也不会交给任何人，包括开发者。</li>
 </ul>
 <p>对于 Google 云端硬盘，Google 会给开发者看使用总量，例如有多少次登录和请求、有多少次失败。里面没有健康数据，也不会说明你是谁。</p>
@@ -193,7 +193,7 @@
 
 <section>
 <h2>手机上留什么，留多久</h2>
-<p>上一份日报里的每月数据保存在 App 里，直到你断开连接或删除 App。使用文件夹时，App 会保存所有读过的月份的每月数据、最近大约两年的每日数据，以及哪些设备型号在哪些日期记录过数据。这样比较不同年份时，不用每次全部重读。你以后在“健康”里关掉的项目，数据也可能还留在这里，但 App 写新的概览时不会再写进去。这些数据在 iPhone 锁定时都是加密的，不会包含在 iCloud 备份中。它们会留到你断开连接或删除 App，改回一个文件之后也一样。</p>
+<p>上一份日报里的每月数据保存在 App 里，直到你断开连接或删除 App。使用文件夹时，App 会保存所有读过的月份的每月数据、最近大约两年的每日数据，以及哪些设备型号在哪些日期记录过数据。这样比较不同年份时，不用每次全部重读。你以后在“健康”里关掉的项目，数据也可能还留在这里，但 App 写新的概览时不会再写进去。如果你以后在“健康”里只允许最近几天的数据，App 分不清这是限制还是没有数据，概览里会保留已有的以前的每月数据。这些数据在 iPhone 锁定时都是加密的，不会包含在 iCloud 备份中。它们会留到你改回一个文件、断开连接或删除 App。改回一个文件时，App 会马上从 iPhone 上删除每日数据、所有月份的数据和设备型号，之后只保留上一份日报里的每月数据。</p>
 <p>你的邮箱地址、App 建的文件和文件夹的编号和名称，以及 App 设置不含健康数据，可能会包含在备份中。</p>
 </section>
 
@@ -246,7 +246,7 @@
 <ul>
 <li><strong>건강 데이터:</strong> iPhone에서 사용자의 Google 계정으로 직접 전송됩니다. 개발자는 서버가 없으며, 앱은 건강 데이터를 개발자에게 보내지 않습니다. 앱이 읽는 항목은 앱의 개인정보 보호 화면에 한국어로 나와 있습니다.</li>
 <li><strong>Google 드라이브 폴더(선택 사항, 버전 2.1 이상):</strong> 앱에서 폴더를 선택한 경우에만 개요 파일 1개와 데이터가 있는 달마다 월별 파일 1개(최대 10년, 120개월)가 사용자의 Google 드라이브에 저장됩니다. 선택하기 전에는 더 오래된 데이터를 보내지 않습니다. 개요에는 데이터를 기록한 기기의 모델명과 날짜가 표시될 수 있습니다. 월별 파일에는 허용한 모든 항목이 날짜별로 들어 있으며, 성관계, 임신, 증상, 기분, 우울 점수, 음주와 같은 민감한 기록이 포함될 수 있습니다. 걸음 수의 시간대를 보면 언제 잤는지 짐작할 수 있습니다. 월별 파일은 연결을 해제하거나 파일 하나로 되돌리거나 앱을 삭제한 뒤에도 사용자가 직접 삭제할 때까지 남아 있습니다. 나중에 건강 앱에서 끈 항목도 이미 저장된 달에는 남아 있습니다. 폴더를 공유하면 나중에 추가되는 달을 포함해 그 안의 모든 내용이 공유됩니다.</li>
-<li><strong>iPhone에 보관되는 데이터:</strong> 월별 수치가 앱에 보관되며, 폴더를 선택한 경우 최근 약 2년간의 일별 수치와 데이터를 기록한 기기의 모델명 및 날짜도 보관됩니다. iCloud 백업에는 포함되지 않습니다. 파일 하나로 되돌린 뒤에도 연결을 해제하거나 앱을 삭제할 때까지 보관됩니다.</li>
+<li><strong>iPhone에 보관되는 데이터:</strong> 월별 수치가 앱에 보관되며, 폴더를 선택한 경우 최근 약 2년간의 일별 수치와 데이터를 기록한 기기의 모델명 및 날짜도 보관됩니다. iCloud 백업에는 포함되지 않습니다. 파일 하나로 되돌리면 일별 수치, 모든 달의 수치, 기기의 모델명이 iPhone에서 즉시 삭제되고, 그 뒤에는 마지막 리포트의 월별 수치만 보관됩니다. 연결을 해제하거나 앱을 삭제하면 모두 삭제됩니다. 나중에 건강 앱에서 최근 날짜만 허용하더라도 개요에는 이미 있는 이전 월별 수치가 남습니다.</li>
 <li><strong>중단과 삭제:</strong> HealthSend의 설정에서 연결을 해제하면 업데이트가 즉시 중단됩니다. 앱이 건강 데이터를 읽지 못하게 하려면 건강 앱을 열고 프로필 사진(일부 iPhone에서는 먼저 ‘둘러보기’를 탭), ‘앱’, HealthSend를 차례로 탭한 다음 항목을 모두 끄세요. 이미 Google 드라이브나 Gmail에 있는 리포트는 그곳에서 직접 삭제할 때까지 남아 있습니다. 리포트를 모두 삭제하려면 먼저 연결을 해제한 다음, 파일이나 폴더 또는 이메일을 삭제하고 휴지통을 비우세요. 연결을 해제하지 않으면 다음 업데이트 때 새 파일이나 이메일이 만들어집니다. 월별 파일 하나만 삭제하면 앱이 자동으로 다시 추가하지는 않습니다. ‘지난 기록 다시 만들기’를 사용하거나, 새 폴더를 만들거나, 다시 연결한 뒤 폴더를 다시 선택하면 다시 추가될 수 있습니다. Google 드라이브는 파일의 이전 버전을 한동안, 보통 최대 30일까지 보관합니다. Gmail 앱 비밀번호는 <a href="https://myaccount.google.com/apppasswords">Google에서 직접 삭제할</a> 때까지 계속 유효합니다.</li>
 <li><strong>지원 이메일에서 처리하는 항목과 목적:</strong> 이메일 주소, 이메일에 표시되는 이름, 이메일 내용. 답변과 문제 해결에만 사용합니다.</li>
 <li><strong>보유 기간과 파기:</strong> 마지막 이메일을 주고받은 날부터 12개월 이내에 삭제합니다. 요청하시면 그 전에 삭제합니다.</li>
