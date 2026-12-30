@@ -20,6 +20,7 @@
 <ul>
 <li>Reads the health data you allow from Apple Health, such as steps, heart rate and workouts. It never writes to Health.</li>
 <li>Makes one report with the last 30 days, monthly figures for 12 months and your profile, such as age and height.</li>
+<li>Keeps a folder in Google Drive instead, if you choose it. It has an overview and one file for every month with data, and each month file lists every day of that month. The files stay there until you delete them. Earlier months are added while the app is open.</li>
 <li>Updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</li>
 </ul>
 </section>
@@ -28,7 +29,7 @@
 <h2>Why it asks for your Google account</h2>
 <p>You pick one place for the report:</p>
 <ul>
-<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for access to files it makes itself (<code>drive.file</code>), and uses it to create and update one file. It can't see anything else in your Google Drive. It shows you which Google account the report goes to.</li>
+<li><strong>Google Drive.</strong> You sign in on Google's own page. The app asks only for access to files it makes itself (<code>drive.file</code>), and uses it to create and update one file or, if you choose it, a folder with an overview and one file for every month. It can't see anything else in your Google Drive. It shows you which Google account the report goes to.</li>
 <li><strong>Gmail.</strong> The app sends the report from your address to yourself, about once a day, with an app password you create. An app password gives access to your mailbox, but the app only uses it to send this email.</li>
 </ul>
 </section>
@@ -54,6 +55,7 @@
 <ul>
 <li>读取你允许的“健康”数据，比如步数、心率和体能训练。不会往“健康”里写任何东西。</li>
 <li>生成一份日报，包含最近 30 天的数据、12 个月的每月数据，以及年龄、身高等个人资料。</li>
+<li>你也可以选择在 Google 云端硬盘里改用文件夹。里面有一份概览，有数据的每个月各有一个文件，列出那个月的每一天。这些文件会一直保留，直到你删除。更早的月份会在 App 打开时补上。</li>
 <li>打开 App 时会更新；解锁 iPhone 后有新数据时，也会在后台更新。具体时间由 iOS 决定。</li>
 </ul>
 </section>
@@ -62,7 +64,7 @@
 <h2>为什么需要你的 Google 账号</h2>
 <p>日报送到哪里，由你选一个：</p>
 <ul>
-<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请访问它自己创建的文件（<code>drive.file</code>），用来创建和更新一个文件，看不到你云端硬盘里的其他内容。App 会显示日报送到了哪个 Google 账号。</li>
+<li><strong>Google 云端硬盘。</strong>你在 Google 自己的页面上登录。App 只申请访问它自己创建的文件（<code>drive.file</code>），用来创建和更新一个文件；如果你选择文件夹，就是一个文件夹，里面有概览和每个月的文件。它看不到你云端硬盘里的其他内容。App 会显示日报送到了哪个 Google 账号。</li>
 <li><strong>Gmail。</strong>App 用你创建的应用专用密码，从你的地址把日报发给你自己，大约每天一封。应用专用密码可以访问你的邮箱，但 App 只用它来发这封邮件。</li>
 </ul>
 </section>
