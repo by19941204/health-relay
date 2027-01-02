@@ -54,7 +54,7 @@
 <div id="result" hidden>
 <h3>1. ¿Qué días y con cuánto detalle?</h3>
 <div class="options"><label>Desde <input type="date" id="from"></label> <label>hasta <input type="date" id="to"></label></div>
-<div class="options"><label><input type="radio" name="mode" id="daily" checked> Una línea por día</label> <label><input type="radio" name="mode" id="each"> Cada registro</label></div>
+<div class="options"><label><input type="radio" name="mode" id="daily" checked> Una fila por día</label> <label><input type="radio" name="mode" id="each"> Cada registro</label></div>
 <p class="soft">Deja las fechas vacías para obtenerlo todo.</p>
 <h3>2. Guarda lo que necesites</h3>
 <div class="wide"><table><thead><tr><th>Datos</th><th>Registros</th><th>Primer y último día</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
@@ -75,12 +75,12 @@
 <section>
 <h2>Cómo leer la tabla</h2>
 <ul>
-<li><strong>Una línea por día</strong> te da la suma (sum), la media (average), el valor más bajo (min) y el más alto (max). Usa la suma para pasos, distancia o energía. Usa la media para la frecuencia cardiaca o el peso.</li>
-<li><strong>Cada fuente tiene su propia línea.</strong> Un iPhone y un reloj suelen contar el mismo paseo. La app Salud elimina esa repetición. Esta página no, así que no sumes las líneas.</li>
+<li><strong>Una fila por día</strong> te da la suma (sum), la media (average), el valor más bajo (min) y el más alto (max). Usa la suma para pasos, distancia o energía. Usa la media para la frecuencia cardiaca o el peso.</li>
+<li><strong>Cada fuente tiene su propia fila.</strong> Un iPhone y un reloj suelen contar el mismo paseo. La app Salud elimina esa repetición. Esta página no, así que no sumes las filas.</li>
 <li><strong>El sueño</strong> aparece por fases, en minutos, en el día en que empezó cada fase. “InBed” (en la cama) y las fases del sueño también se solapan.</li>
 <li><strong>Cada registro</strong> muestra el inicio, el final, el valor y la unidad tal como los guardó tu iPhone. La columna utcOffset indica la zona horaria.</li>
 </ul>
-<p>Excel muestra como máximo 1 048 576 líneas. La frecuencia cardiaca de varios años con un reloj puede ocupar más. En ese caso, elige un periodo más corto o una línea por día.</p>
+<p>Excel muestra como máximo 1 048 576 filas. La frecuencia cardiaca de varios años con un reloj puede ocupar más. En ese caso, elige un periodo más corto o una fila por día.</p>
 </section>
 
 <section>
@@ -93,7 +93,7 @@
 <section>
 <h2>Cómo pasar los datos a ChatGPT, Claude o Gemini</h2>
 <p>La exportación completa suele ser demasiado para un asistente. Según <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI</a>, ChatGPT admite documentos de hasta 512 MB, pero solo 2 millones de tokens de texto, y unos 50 MB para un CSV. Según <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Anthropic</a>, Claude admite archivos de hasta 500 MB en un chat, y su lista de formatos incluye CSV, pero no XML ni ZIP.</p>
-<p>Funciona mejor una tabla pequeña. Guarda un solo tipo de datos con una línea por día y adjunta ese archivo CSV. La empresa que está detrás del asistente recibe entonces esos datos según sus propias condiciones.</p>
+<p>Funciona mejor una tabla pequeña. Guarda un solo tipo de datos con una fila por día y adjunta ese archivo CSV. La empresa que está detrás del asistente recibe entonces esos datos según sus propias condiciones.</p>
 <p>Si quieres que tu asistente tenga cifras nuevas cada día, mira <a href="read-apple-health-with-ai-es.html">cómo dejar que un asistente lea tus datos de salud</a>.</p>
 </section>
 
@@ -104,7 +104,7 @@
 <tr><td>Consultar un solo valor</td><td>En la app Salud: abre el tipo de datos, baja y toca “Mostrar todos los datos”</td><td>Gratis</td></tr>
 <tr><td>Una tabla una vez, o de vez en cuando</td><td>Esta página</td><td>Gratis</td></tr>
 <tr><td>Archivos CSV que se crean solos una y otra vez</td><td>Una app para eso, como <a href="https://apps.apple.com/es/app/id1115567069">Health Auto Export</a></td><td>1,99 € al mes, 7,99 € al año o 29,99 € una sola vez, después de 7 días gratis</td></tr>
-<tr><td>Un informe para leer, o para tu asistente, siempre al día</td><td><a href="es/">HealthSend</a>, la app que desarrollo</td><td>Gratis durante 30 días; después, 0,99 € en España o el precio de tu país, una sola vez</td></tr>
+<tr><td>Un informe para leer, o para tu asistente, y que se mantiene al día</td><td><a href="es/">HealthSend</a>, la app que desarrollo</td><td>Gratis durante 30 días; después, 0,99 € en España o el precio de tu país, una sola vez</td></tr>
 <tr><td>Llevarte los datos a un móvil Android</td><td>Mira <a href="iphone-to-android-health-data.html" hreflang="en">qué se pasa y qué no</a> (en inglés)</td><td>Gratis</td></tr>
 </table></div>
 <p>HealthSend no puede abrir un archivo de exportación ni crea CSV. Guarda valores por día como informe de texto en tu propio Google Drive o Gmail, en un solo archivo o con un archivo por cada mes, hasta 10 años atrás. Necesitas una cuenta de Google. No se vende en Estados Unidos, China continental, Hong Kong, Macao, Taiwán, Rusia ni Turquía.</p>
@@ -142,7 +142,7 @@
 <p>¿Has encontrado un error? Escribe a <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>. <a href="privacy.html">Política de privacidad</a> · <a href="support.html">Ayuda</a> · <a href="terms.html">Términos</a> (en inglés)</p>
 </footer>
 </main>
-<script type="application/json" id="texts">{"reading":"Leyendo el archivo. Los archivos muy grandes tardan unos minutos.","found":"Encontrados {n} registros de {k} tipos. Día más reciente: {d}.","empty":"El archivo es una exportación de Salud, pero no contiene datos.","save":"Guardar CSV","done":"Guardado ✓","saving":"Creando tu tabla.","saved":"Guardado {f} con {n} líneas. Míralo en tus descargas.","nothing":"No hay nada en esos días. Elige otras fechas.","dates":"La primera fecha es posterior a la segunda. Cámbialas.","excel":"Es más de lo que Excel puede mostrar. Elige menos días o una línea por día.","badZip":"No se puede leer este ZIP. Usa el archivo original del iPhone, o descomprímelo y elige el archivo XML.","oldBrowser":"Este navegador es demasiado antiguo para abrir archivos ZIP. Descomprímelo y elige el archivo XML.","notHealth":"Esto no parece una exportación de la app Salud. Elige el archivo ZIP o XML de la exportación.","failed":"Algo ha fallado al leer el archivo. Inténtalo de nuevo.","names":{"StepCount":"Pasos","DistanceWalkingRunning":"Distancia a pie y corriendo","FlightsClimbed":"Pisos subidos","ActiveEnergyBurned":"Energía activa","BasalEnergyBurned":"Energía en reposo","AppleExerciseTime":"Minutos de ejercicio","AppleStandTime":"Minutos de pie","Workouts":"Entrenamientos","ActivityRings":"Anillos de actividad","SleepAnalysis":"Sueño","HeartRate":"Frecuencia cardiaca","RestingHeartRate":"Frecuencia cardiaca en reposo","WalkingHeartRateAverage":"Frecuencia cardiaca al caminar","HeartRateVariabilitySDNN":"Variabilidad de la frecuencia cardiaca","BodyMass":"Peso","BodyMassIndex":"Índice de masa corporal","BodyFatPercentage":"Grasa corporal","Height":"Estatura","BloodPressureSystolic":"Tensión arterial, valor alto","BloodPressureDiastolic":"Tensión arterial, valor bajo","OxygenSaturation":"Oxígeno en sangre","RespiratoryRate":"Frecuencia respiratoria","BodyTemperature":"Temperatura corporal","BloodGlucose":"Glucosa en sangre","VO2Max":"Capacidad cardiovascular (VO2 máx.)","DistanceCycling":"Distancia en bicicleta","MindfulSession":"Minutos de atención plena","DietaryWater":"Agua"}}</script>
+<script type="application/json" id="texts">{"reading":"Leyendo el archivo. Los archivos muy grandes tardan unos minutos.","found":"Encontrados {n} registros de {k} tipos. Día más reciente: {d}.","empty":"El archivo es una exportación de Salud, pero no contiene datos.","save":"Guardar CSV","done":"Guardado ✓","saving":"Creando tu tabla.","saved":"Guardado {f} con {n} filas. Míralo en tus descargas.","nothing":"No hay nada en esos días. Elige otras fechas.","dates":"La primera fecha es posterior a la segunda. Cámbialas.","excel":"Es más de lo que Excel puede mostrar. Elige menos días o una fila por día.","badZip":"No se puede leer este ZIP. Usa el archivo original del iPhone, o descomprímelo y elige el archivo XML.","oldBrowser":"Este navegador es demasiado antiguo para abrir archivos ZIP. Descomprímelo y elige el archivo XML.","notHealth":"Esto no parece una exportación de la app Salud. Elige el archivo ZIP o XML de la exportación.","failed":"Algo ha fallado al leer el archivo. Inténtalo de nuevo.","names":{"StepCount":"Pasos","DistanceWalkingRunning":"Distancia a pie y corriendo","FlightsClimbed":"Pisos subidos","ActiveEnergyBurned":"Energía activa","BasalEnergyBurned":"Energía en reposo","AppleExerciseTime":"Minutos de ejercicio","AppleStandTime":"Minutos de pie","Workouts":"Entrenamientos","ActivityRings":"Anillos de actividad","SleepAnalysis":"Sueño","HeartRate":"Frecuencia cardiaca","RestingHeartRate":"Frecuencia cardiaca en reposo","WalkingHeartRateAverage":"Frecuencia cardiaca al caminar","HeartRateVariabilitySDNN":"Variabilidad de la frecuencia cardiaca","BodyMass":"Peso","BodyMassIndex":"Índice de masa corporal","BodyFatPercentage":"Grasa corporal","Height":"Estatura","BloodPressureSystolic":"Tensión arterial, valor alto","BloodPressureDiastolic":"Tensión arterial, valor bajo","OxygenSaturation":"Oxígeno en sangre","RespiratoryRate":"Frecuencia respiratoria","BodyTemperature":"Temperatura corporal","BloodGlucose":"Glucosa en sangre","VO2Max":"Capacidad cardiovascular (VO2 máx.)","DistanceCycling":"Distancia en bicicleta","MindfulSession":"Minutos de atención plena","DietaryWater":"Agua"}}</script>
 <script src="export-tool.js"></script>
 </body>
 </html>

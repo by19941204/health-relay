@@ -66,10 +66,10 @@
 <h2>iPhone에서 파일을 내보내는 방법</h2>
 <ol>
 <li>건강 앱을 열고 요약을 탭한 다음, 내 사진이나 이니셜을 탭합니다. 요약이 보이지 않으면 먼저 둘러보기를 탭합니다.</li>
-<li>‘모든 건강 데이터 내보내기’를 탭합니다. 몇 년치 데이터가 있으면 시간이 걸릴 수 있습니다.</li>
+<li>‘모든 건강 데이터 내보내기’를 탭합니다. 몇 년 치 데이터가 있으면 시간이 걸릴 수 있습니다.</li>
 <li>ZIP 파일을 파일 앱에 저장하거나 AirDrop으로 컴퓨터에 보냅니다. 압축을 풀 필요는 없습니다.</li>
 </ol>
-<p>자세한 단계는 Apple의 <a href="https://support.apple.com/ko-kr/guide/iphone/iph5ede58c3d/ios">iPhone 사용 설명서</a>에 나와 있습니다. 내보내면 항상 모든 데이터가 들어갑니다. 건강 앱에서는 걸음 수만, 또는 한 달치만 고를 수 없습니다. 그래서 위의 도구를 만들었습니다.</p>
+<p>자세한 단계는 Apple의 <a href="https://support.apple.com/ko-kr/guide/iphone/iph5ede58c3d/ios">iPhone 사용 설명서</a>에 나와 있습니다. 내보내면 항상 모든 데이터가 들어갑니다. 건강 앱에서는 걸음 수만, 또는 한 달 치만 고를 수 없습니다. 그래서 위의 도구를 만들었습니다.</p>
 </section>
 
 <section>
@@ -80,12 +80,12 @@
 <li><strong>수면</strong>은 단계별로 몇 분인지, 그 단계가 시작된 날에 표시됩니다. ‘InBed’(침대에 있던 시간)와 수면 단계도 서로 겹칩니다.</li>
 <li><strong>모든 기록</strong>을 고르면 시작, 끝, 값, 단위가 iPhone에 저장된 그대로 나옵니다. utcOffset 열은 시간대입니다.</li>
 </ul>
-<p>Excel은 최대 1,048,576줄까지 표시합니다. 워치를 몇 년 쓰면 심박수는 이보다 길어질 수 있습니다. 그럴 때는 기간을 줄이거나 하루에 한 줄을 고르세요.</p>
+<p>Excel은 최대 1,048,576줄까지 표시합니다. 워치를 몇 년 쓰면 심박수 데이터는 이 줄 수를 넘을 수 있습니다. 그럴 때는 기간을 줄이거나 하루에 한 줄을 고르세요.</p>
 </section>
 
 <section>
 <h2>왜 파일이 너무 커서 열리지 않을까요?</h2>
-<p>내보낼 때 측정 한 번마다 글자 한 줄이 기록되고, 워치는 하루 종일 측정합니다. <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a>의 한 사례에서는 255MB짜리 ZIP의 압축을 풀었더니 6.7GB가 되었고, 기본 파일만 4.7GB였습니다. 독일 잡지 <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a>는 이런 파일을 열면 Excel이 거의 멈춘다고 썼습니다.</p>
+<p>내보낼 때 측정 한 번마다 글자 한 줄이 기록되고, 워치는 하루 종일 측정합니다. <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a>의 한 사례에서는 255MB짜리 ZIP의 압축을 풀었더니 6.7GB가 되었고, 그중 메인 파일 하나만 해도 4.7GB였습니다. 독일 잡지 <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a>는 이런 파일을 열면 Excel이 거의 멈춘다고 썼습니다.</p>
 <p>이 페이지는 파일을 조금씩 나누어 읽으며 한꺼번에 불러오지 않습니다. 2027년 1월 2일에 제 Mac mini의 Chrome에서 가상의 내보내기 파일(XML 4.7GB, 기록 1,090만 개)로 테스트했습니다. 여는 데 약 8초, 날짜별 걸음 수를 저장하는 데 다시 약 8초가 걸렸습니다.</p>
 <p>ZIP에는 운동 경로(GPX 파일)와 심전도(CSV 파일)도 들어 있습니다. 이 페이지에서는 다루지 않습니다. 필요하면 ZIP의 압축을 푸세요.</p>
 </section>
@@ -123,7 +123,7 @@
 
 <section>
 <h2>자주 묻는 질문</h2>
-<h3>걸음 수만, 또는 한 달치만 내보낼 수 있나요?</h3>
+<h3>걸음 수만, 또는 한 달 치만 내보낼 수 있나요?</h3>
 <p>건강 앱에서는 할 수 없습니다. 모두 내보낸 다음 여기에서 파일을 열고, 날짜를 고른 뒤 걸음 수만 저장하세요.</p>
 <h3>iPhone에서 내보내기가 멈추거나 파일이 비어 있습니다. 어떻게 하나요?</h3>
 <p>Apple의 공식 해결 방법을 찾지 못해서 확실한 방법을 약속드릴 수는 없습니다. iPhone의 저장 공간을 넉넉히 비우고 화면을 켜 둔 채 기다리는 방법은 해 볼 만합니다.</p>

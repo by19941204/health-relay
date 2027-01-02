@@ -86,7 +86,7 @@
 <section>
 <h2>Waarom is het bestand te groot om te openen?</h2>
 <p>De export schrijft één regel tekst voor elke meting, en een horloge meet de hele dag. In een voorbeeld van <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a> werd een zip-bestand van 255 MB na het uitpakken 6,7 GB, waarvan 4,7 GB voor het hoofdbestand. Het Duitse blad <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a> schrijft dat Excel bij zulke bestanden bijna vastloopt.</p>
-<p>Deze pagina leest het bestand in kleine stukjes en laadt nooit alles tegelijk. Op 2 januari 2027 heb ik haar getest in Chrome op mijn Mac mini, met een verzonnen export: 4,7 GB XML met 10,9 miljoen metingen. Openen duurde ongeveer 8 seconden, de stappen per dag bewaren nog eens 8.</p>
+<p>Deze pagina leest het bestand in kleine stukjes en laadt nooit alles tegelijk. Op 2 januari 2027 heb ik de pagina getest in Chrome op mijn Mac mini, met een verzonnen export: 4,7 GB XML met 10,9 miljoen metingen. Openen duurde ongeveer 8 seconden, de stappen per dag bewaren nog eens 8.</p>
 <p>In het zip-bestand zitten ook je work-outroutes als GPX-bestanden en je ecg’s als CSV-bestanden. Deze pagina laat ze weg. Pak het zip-bestand uit om ze te krijgen.</p>
 </section>
 
@@ -112,11 +112,11 @@
 
 <section>
 <h2>Is dit veilig voor mijn gezondheidsgegevens?</h2>
-<p>Je export bevat alles uit de Gezondheid-app, dus let op waar je hem opent. Sommige websites voor omzetten sturen je bestand naar hun server. Deze pagina niet:</p>
+<p>Je export bevat alles uit de Gezondheid-app, dus let op waar je hem opent. Sommige websites die bestanden omzetten, sturen je bestand naar hun server. Deze pagina niet:</p>
 <ul>
 <li>De pagina is zo ingesteld dat je browser verbindingen met andere servers blokkeert.</li>
 <li>Je kunt het testen: laad deze pagina, zet je internetverbinding uit en kies dan het bestand. Het werkt nog steeds.</li>
-<li>Er zijn geen cookies, advertenties of statistieken. De code is kort en <a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">iedereen kan haar lezen</a>.</li>
+<li>Er zijn geen cookies, advertenties of statistieken. De code is kort en <a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">iedereen kan die lezen</a>.</li>
 </ul>
 <p>Het CSV-bestand komt in je downloads. Verwijder het als je het niet meer nodig hebt, vooral op een gedeelde computer.</p>
 </section>
@@ -132,7 +132,7 @@
 <h3>Werkt het ook op de iPhone zelf?</h3>
 <p>Dat zou moeten, met een recente versie van Safari: bewaar de export in Bestanden en kies hem hier. Tot nu toe heb ik deze pagina alleen op een computer getest.</p>
 <h3>Kan ik de gegevens terugzetten in de Gezondheid-app?</h3>
-<p>Nee, niet met deze pagina. Ze leest alleen.</p>
+<p>Nee, niet met deze pagina. De pagina kan alleen lezen.</p>
 <h3>Is dit medisch advies?</h3>
 <p>Nee. De pagina sorteert je eigen metingen en zegt niets over wat ze betekenen.</p>
 </section>
