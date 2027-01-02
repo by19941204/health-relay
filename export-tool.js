@@ -95,10 +95,11 @@ async function look(src) {
   $("bar").hidden = true; if (!all.size) return say(T.empty, true);
   const order = Object.keys(T.names), rank = k => { const i = order.indexOf(k); return i < 0 ? 999 : i; };
   const rows = [...all].sort((x, y) => rank(x[0]) - rank(y[0]) || nameOf(x[0]).localeCompare(nameOf(y[0])));
+  const count = document.querySelector("#result thead th:nth-child(2)").textContent;
   $("rows").replaceChildren(...rows.map(([k, s]) => {
     const tr = document.createElement("tr"), b = document.createElement("button"); b.type = "button"; b.textContent = T.save; b.setAttribute("aria-label", T.save + ": " + nameOf(k)); b.onclick = () => save(k).then(ok => { if (ok) b.textContent = T.done; }).catch(fail);
-    const when = document.createElement("span"); when.append(s.a + " –", document.createElement("wbr"), " " + s.b);
-    for (const c of [nameOf(k), N.format(s.n), when, b]) { const td = document.createElement("td"); td.append(c); tr.append(td); } return tr;
+    const when = document.createElement("span"); when.append((s.a + " – " + s.b).replace(/-/g, "\u2011")); // dates don't break inside
+    for (const c of [nameOf(k), N.format(s.n), when, b]) { const td = document.createElement("td"); td.append(c); tr.append(td); } tr.children[1].dataset.label = count; return tr;
   }));
   const last = rows.map(r => r[1].b).sort().pop(), total = rows.reduce((n, r) => n + r[1].n, 0);
   $("from").value = $("to").value = ""; $("result").hidden = false; say(fill(T.found, { n: N.format(total), k: N.format(rows.length), d: last }));

@@ -19,7 +19,7 @@ The report updates when you open the app, and in the background after you unlock
 
 ## Free tool: open an Apple Health export
 
-[Open export.zip or export.xml in your browser and save it as CSV](https://by19941204.github.io/health-relay/open-apple-health-export.html). It works without the app, reads files of several gigabytes, and uploads nothing. The code is in [export-tool.js](export-tool.js).
+[Open export.zip or export.xml in your browser and save it as CSV](https://by19941204.github.io/health-relay/open-apple-health-export.html). It works without the app, reads files of several gigabytes, and uploads nothing. The code is in [export-tool.js](export-tool.js). The page is in 11 languages.
 
 More guides: [moving from iPhone to Android](https://by19941204.github.io/health-relay/iphone-to-android-health-data.html) · [health data for your doctor, outside the US](https://by19941204.github.io/health-relay/health-data-for-your-doctor.html)
 

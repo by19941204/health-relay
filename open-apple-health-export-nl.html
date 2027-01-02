@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Apple Gezondheid-export (export.xml) openen en als CSV bewaren, gratis in je browser</title>
+<meta name="description" content="Kies het zip-bestand uit de Gezondheid-app van je iPhone en bewaar stappen, slaap of hartslag als CSV-tabel. Ook voor heel grote bestanden. Er wordt niets geüpload.">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<link rel="alternate" hreflang="ja" href="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<link rel="alternate" hreflang="de" href="https://by19941204.github.io/health-relay/open-apple-health-export-de.html">
+<link rel="alternate" hreflang="fr" href="https://by19941204.github.io/health-relay/open-apple-health-export-fr.html">
+<link rel="alternate" hreflang="es" href="https://by19941204.github.io/health-relay/open-apple-health-export-es.html">
+<link rel="alternate" hreflang="it" href="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<link rel="alternate" hreflang="pt-BR" href="https://by19941204.github.io/health-relay/open-apple-health-export-pt-br.html">
+<link rel="alternate" hreflang="ko" href="https://by19941204.github.io/health-relay/open-apple-health-export-ko.html">
+<link rel="alternate" hreflang="nl" href="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<link rel="alternate" hreflang="pl" href="https://by19941204.github.io/health-relay/open-apple-health-export-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="Apple Gezondheid-export (export.xml) openen en als CSV bewaren, gratis in je browser">
+<meta property="og:description" content="Kies het zip-bestand uit de Gezondheid-app van je iPhone en bewaar stappen, slaap of hartslag als CSV-tabel. Ook voor heel grote bestanden. Er wordt niets geüpload.">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Apple Gezondheid-export (export.xml) openen en als CSV bewaren, gratis in je browser","description":"Kies het zip-bestand uit de Gezondheid-app van je iPhone en bewaar stappen, slaap of hartslag als CSV-tabel. Ook voor heel grote bestanden. Er wordt niets geüpload.","inLanguage":"nl","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/open-apple-health-export-nl.html"},{"@context":"https://schema.org","@type":"WebApplication","name":"Apple Gezondheid-export (export.xml) openen en als CSV bewaren, gratis in je browser","description":"Kies het zip-bestand uit de Gezondheid-app van je iPhone en bewaar stappen, slaap of hartslag als CSV-tabel. Ook voor heel grote bestanden. Er wordt niets geüpload.","url":"https://by19941204.github.io/health-relay/open-apple-health-export-nl.html","inLanguage":"nl","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,"author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]</script>
+</head>
+<body>
+<main>
+<nav><a href="nl/">HealthSend</a><a href="open-apple-health-export.html" lang="en" hreflang="en">English</a><a href="open-apple-health-export-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="open-apple-health-export-ja.html" lang="ja" hreflang="ja">日本語</a><a href="open-apple-health-export-de.html" lang="de" hreflang="de">Deutsch</a><a href="open-apple-health-export-fr.html" lang="fr" hreflang="fr">Français</a><a href="open-apple-health-export-es.html" lang="es" hreflang="es">Español</a><a href="open-apple-health-export-it.html" lang="it" hreflang="it">Italiano</a><a href="open-apple-health-export-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="open-apple-health-export-ko.html" lang="ko" hreflang="ko">한국어</a><a href="open-apple-health-export-pl.html" lang="pl" hreflang="pl">Polski</a></nav>
+<h1>Je export uit Gezondheid openen en als tabel (CSV) bewaren</h1>
+<p class="soft">Laatst gecontroleerd op 2 januari 2027. Gemaakt door Tomihiro Fushino. Ook HealthSend, een iPhone-app verderop op deze pagina, heb ik gemaakt.</p>
+
+<section>
+<h2>Kort gezegd</h2>
+<p>De export uit de Gezondheid-app is één groot XML-bestand. Het is gemaakt voor programma’s, niet om te lezen. Kies het hieronder: deze pagina laat zien wat erin zit en bewaart het deel dat je wilt als CSV-tabel voor Excel, Numbers of Google Spreadsheets.</p>
+<p>Het is gratis en je bestand wordt niet geüpload. Je browser doet al het werk op je eigen apparaat.</p>
+</section>
+
+<section id="tool">
+<h2>Open je bestand</h2>
+<p><input type="file" id="file" class="file" accept=".zip,.xml,application/zip,text/xml"><label for="file" class="get">Kies het zip- of XML-bestand</label> <button type="button" id="sample" class="second">Probeer het met verzonnen gegevens</button></p>
+<p id="state" class="soft" role="status">Op een computer kun je het bestand ook hierheen slepen.</p>
+<progress id="bar" max="1" value="0" hidden aria-label="Progress"></progress>
+<div id="result" hidden>
+<h3>1. Welke dagen, en hoe precies?</h3>
+<div class="options"><label>Van <input type="date" id="from"></label> <label>tot en met <input type="date" id="to"></label></div>
+<div class="options"><label><input type="radio" name="mode" id="daily" checked> Eén regel per dag</label> <label><input type="radio" name="mode" id="each"> Elke meting apart</label></div>
+<p class="soft">Laat de datums leeg om alles te krijgen.</p>
+<h3>2. Bewaar wat je nodig hebt</h3>
+<div class="wide"><table><thead><tr><th>Gegevens</th><th>Metingen</th><th>Eerste en laatste dag</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<noscript><p>Deze tool heeft JavaScript nodig.</p></noscript>
+</section>
+
+<section>
+<h2>Zo krijg je het bestand van je iPhone</h2>
+<ol>
+<li>Open de Gezondheid-app en tik op ‘Overzicht’ en daarna op je foto of initialen. Zie je ‘Overzicht’ niet, tik dan eerst op ‘Gegevens’.</li>
+<li>Tik op ‘Exporteer alle gezondheidsgegevens’. Met jaren aan gegevens kan dat even duren.</li>
+<li>Bewaar het zip-bestand in de Bestanden-app of stuur het met AirDrop naar je computer. Uitpakken hoeft niet.</li>
+</ol>
+<p>Apple beschrijft de stappen in de <a href="https://support.apple.com/nl-nl/guide/iphone/iph5ede58c3d/ios">iPhone-gebruikershandleiding</a>. De export bevat altijd alles. In de Gezondheid-app kun je niet alleen stappen of alleen één maand kiezen. Daarvoor is de tool hierboven.</p>
+</section>
+
+<section>
+<h2>Zo lees je de tabel</h2>
+<ul>
+<li><strong>Eén regel per dag</strong> geeft je de som (sum), het gemiddelde (average), de laagste (min) en de hoogste waarde (max). Gebruik de som voor stappen, afstand of energie. Gebruik het gemiddelde voor hartslag of gewicht.</li>
+<li><strong>Elke bron heeft een eigen regel.</strong> Een iPhone en een horloge tellen vaak dezelfde wandeling. De Gezondheid-app haalt die overlap eruit. Deze pagina niet, dus tel de regels niet bij elkaar op.</li>
+<li><strong>Slaap</strong> staat per fase in minuten, op de dag waarop de fase begon. Ook ‘InBed’ (in bed) en de slaapfasen overlappen elkaar.</li>
+<li><strong>Elke meting apart</strong> geeft het begin, het einde, de waarde en de eenheid zoals je iPhone ze heeft bewaard. De kolom utcOffset toont de tijdzone.</li>
+</ul>
+<p>Excel toont maximaal 1.048.576 regels. De hartslag van een paar jaar met een horloge kan langer zijn. Kies dan een kortere periode of één regel per dag.</p>
+</section>
+
+<section>
+<h2>Waarom is het bestand te groot om te openen?</h2>
+<p>De export schrijft één regel tekst voor elke meting, en een horloge meet de hele dag. In een voorbeeld van <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a> werd een zip-bestand van 255 MB na het uitpakken 6,7 GB, waarvan 4,7 GB voor het hoofdbestand. Het Duitse blad <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a> schrijft dat Excel bij zulke bestanden bijna vastloopt.</p>
+<p>Deze pagina leest het bestand in kleine stukjes en laadt nooit alles tegelijk. Op 2 januari 2027 heb ik haar getest in Chrome op mijn Mac mini, met een verzonnen export: 4,7 GB XML met 10,9 miljoen metingen. Openen duurde ongeveer 8 seconden, de stappen per dag bewaren nog eens 8.</p>
+<p>In het zip-bestand zitten ook je work-outroutes als GPX-bestanden en je ecg’s als CSV-bestanden. Deze pagina laat ze weg. Pak het zip-bestand uit om ze te krijgen.</p>
+</section>
+
+<section>
+<h2>Zo geef je de gegevens aan ChatGPT, Claude of Gemini</h2>
+<p>De hele export is meestal te veel voor een assistent. Volgens <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI</a> accepteert ChatGPT documenten tot 512 MB, maar slechts 2 miljoen tokens tekst, en ongeveer 50 MB voor een CSV-bestand. Volgens <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Anthropic</a> accepteert Claude in een chat bestanden tot 500 MB, en de lijst met bestandstypen noemt wel CSV, maar geen XML of zip.</p>
+<p>Een kleine tabel werkt beter. Bewaar één soort gegevens met één regel per dag en voeg dat CSV-bestand toe. Het bedrijf achter de assistent ontvangt die gegevens dan onder zijn eigen voorwaarden.</p>
+<p>Wil je dat je assistent elke dag nieuwe cijfers heeft? Lees dan <a href="read-apple-health-with-ai-nl.html">hoe een assistent je gezondheidsgegevens kan lezen</a>.</p>
+</section>
+
+<section>
+<h2>Welke manier past bij jou?</h2>
+<div class="wide"><table>
+<tr><th>Je wilt</th><th>Een goede manier</th><th>Kosten</th></tr>
+<tr><td>één waarde opzoeken</td><td>In de Gezondheid-app: open het soort gegevens, scrol omlaag en tik op ‘Toon alle gegevens’</td><td>Gratis</td></tr>
+<tr><td>één keer, of af en toe, een tabel</td><td>Deze pagina</td><td>Gratis</td></tr>
+<tr><td>CSV-bestanden die steeds vanzelf worden gemaakt</td><td>Een app daarvoor, zoals <a href="https://apps.apple.com/nl/app/id1115567069">Health Auto Export</a></td><td>Na 7 gratis dagen € 1,99 per maand, € 7,99 per jaar of één keer € 29,99</td></tr>
+<tr><td>een rapport om te lezen, of voor je assistent, dat actueel blijft</td><td><a href="nl/">HealthSend</a>, de app die ik maak</td><td>30 dagen gratis, daarna één keer € 0,99</td></tr>
+<tr><td>je gegevens meenemen naar een Android-telefoon</td><td>Lees <a href="iphone-to-android-health-data.html" hreflang="en">wat er meegaat en wat niet</a> (in het Engels)</td><td>Gratis</td></tr>
+</table></div>
+<p>HealthSend kan geen exportbestand openen en maakt geen CSV. De app bewaart dagcijfers als tekstrapport in je eigen Google Drive of Gmail, als één bestand of als één bestand voor elke maand, tot 10 jaar terug. Je hebt een Google-account nodig. De app is niet te koop in de VS, het vasteland van China, Hongkong, Macau, Taiwan, Rusland en Turkije.</p>
+</section>
+
+<section>
+<h2>Is dit veilig voor mijn gezondheidsgegevens?</h2>
+<p>Je export bevat alles uit de Gezondheid-app, dus let op waar je hem opent. Sommige websites voor omzetten sturen je bestand naar hun server. Deze pagina niet:</p>
+<ul>
+<li>De pagina is zo ingesteld dat je browser verbindingen met andere servers blokkeert.</li>
+<li>Je kunt het testen: laad deze pagina, zet je internetverbinding uit en kies dan het bestand. Het werkt nog steeds.</li>
+<li>Er zijn geen cookies, advertenties of statistieken. De code is kort en <a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">iedereen kan haar lezen</a>.</li>
+</ul>
+<p>Het CSV-bestand komt in je downloads. Verwijder het als je het niet meer nodig hebt, vooral op een gedeelde computer.</p>
+</section>
+
+<section>
+<h2>Vragen en antwoorden</h2>
+<h3>Kan ik alleen mijn stappen of alleen één maand exporteren?</h3>
+<p>In de Gezondheid-app niet. Exporteer alles, open het bestand hier, kies de dagen en bewaar alleen de stappen.</p>
+<h3>De export op mijn iPhone blijft hangen of is leeg. Wat kan ik doen?</h3>
+<p>Ik heb hiervoor geen officiële oplossing van Apple gevonden, dus ik kan niets beloven. Genoeg vrije ruimte op de iPhone en een scherm dat aan blijft zijn het proberen waard.</p>
+<h3>Waarom zijn de cijfers hoger dan in de Gezondheid-app?</h3>
+<p>Omdat de iPhone en het horloge allebei tellen. Kijk naar één bron. Zie ‘Zo lees je de tabel’ hierboven.</p>
+<h3>Werkt het ook op de iPhone zelf?</h3>
+<p>Dat zou moeten, met een recente versie van Safari: bewaar de export in Bestanden en kies hem hier. Tot nu toe heb ik deze pagina alleen op een computer getest.</p>
+<h3>Kan ik de gegevens terugzetten in de Gezondheid-app?</h3>
+<p>Nee, niet met deze pagina. Ze leest alleen.</p>
+<h3>Is dit medisch advies?</h3>
+<p>Nee. De pagina sorteert je eigen metingen en zegt niets over wat ze betekenen.</p>
+</section>
+
+<footer>
+<p>HealthSend is onafhankelijk. De app is niet verbonden aan Apple, Google, OpenAI, Anthropic of de andere bedrijven die hier worden genoemd, en wordt niet door hen ondersteund of aanbevolen. iPhone is een handelsmerk van Apple Inc., gedeponeerd in de Verenigde Staten en andere landen en regio’s. Apple Health is een handelsmerk van Apple Inc. Google Drive, Gmail en Gemini zijn handelsmerken van Google LLC. ChatGPT is een handelsmerk van OpenAI. Claude is een handelsmerk van Anthropic. Excel is een handelsmerk van Microsoft. Andere namen zijn eigendom van de betreffende eigenaars.</p>
+<p>Een fout gevonden? Schrijf naar <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>. <a href="privacy.html">Privacybeleid</a> · <a href="support.html">Ondersteuning</a> · <a href="terms.html">Gebruiksvoorwaarden</a> (Engels)</p>
+</footer>
+</main>
+<script type="application/json" id="texts">{"reading":"Het bestand wordt gelezen. Bij heel grote bestanden duurt dat een paar minuten.","found":"{n} metingen van {k} soorten gevonden. De nieuwste dag is {d}.","empty":"Het bestand is een export uit Gezondheid, maar er zitten geen gegevens in.","save":"Bewaar CSV","done":"Bewaard ✓","saving":"Je tabel wordt gemaakt.","saved":"{f} met {n} regels is bewaard. Kijk in je downloads.","nothing":"Er is niets op deze dagen. Kies andere datums.","dates":"De eerste datum is later dan de tweede. Pas ze aan.","excel":"Dit is meer dan Excel kan tonen. Kies minder dagen of één regel per dag.","badZip":"Dit zip-bestand kan niet worden gelezen. Gebruik het originele bestand van je iPhone, of pak het uit en kies het XML-bestand.","oldBrowser":"Deze browser is te oud om zip-bestanden te openen. Pak het bestand uit en kies het XML-bestand.","notHealth":"Dit lijkt geen export uit de Gezondheid-app. Kies het zip- of XML-bestand van de export.","failed":"Er ging iets mis bij het lezen van het bestand. Probeer het opnieuw.","names":{"StepCount":"Stappen","DistanceWalkingRunning":"Wandel- en hardloopafstand","FlightsClimbed":"Trappen gelopen","ActiveEnergyBurned":"Actieve energie","BasalEnergyBurned":"Rustenergie","AppleExerciseTime":"Minuten beweging","AppleStandTime":"Minuten staan","Workouts":"Work-outs","ActivityRings":"Activiteitsringen","SleepAnalysis":"Slaap","HeartRate":"Hartslag","RestingHeartRate":"Hartslag in rust","WalkingHeartRateAverage":"Hartslag tijdens wandelen","HeartRateVariabilitySDNN":"Hartslagvariabiliteit","BodyMass":"Gewicht","BodyMassIndex":"Body mass index","BodyFatPercentage":"Lichaamsvet","Height":"Lengte","BloodPressureSystolic":"Bloeddruk, bovendruk","BloodPressureDiastolic":"Bloeddruk, onderdruk","OxygenSaturation":"Zuurstof in bloed","RespiratoryRate":"Ademhalingsfrequentie","BodyTemperature":"Lichaamstemperatuur","BloodGlucose":"Bloedglucose","VO2Max":"Cardioconditie (VO2max)","DistanceCycling":"Fietsafstand","MindfulSession":"Minuten mindfulness","DietaryWater":"Water"}}</script>
+<script src="export-tool.js"></script>
+</body>
+</html>

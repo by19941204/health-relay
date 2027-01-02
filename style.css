@@ -54,3 +54,9 @@ progress { width: 100%; accent-color: #cf2338; }
 #rows span { display: inline-block; min-width: 6.2em; }
 #rows td:nth-child(2), #rows td:nth-child(3) { font-variant-numeric: tabular-nums; }
 @media (max-width: 560px) { .second { margin: 8px 0 0; } }
+@media (max-width: 560px) {
+  #result thead { display: none; } #result table, #rows { display: block; }
+  #rows tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; border-bottom: 1px solid var(--line); padding: 10px 0; }
+  #rows td { border: 0; padding: 0; color: var(--soft); } #rows td:nth-child(1) { font-size: 16px; font-weight: 600; color: var(--text); }
+  #rows td:nth-child(2)::before { content: attr(data-label) ": "; } #rows td:nth-child(4) { grid-column: 2; grid-row: 1 / span 3; } #rows span { min-width: 0; }
+}

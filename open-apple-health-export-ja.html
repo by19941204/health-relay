@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Appleヘルスケアの書き出しデータ（XML）を開いてCSVに変換する無料ページ</title>
+<meta name="description" content="iPhoneのヘルスケアアプリから書き出したZIPファイルを選ぶだけで、歩数、睡眠、心拍数などをCSVの表として保存できます。とても大きなファイルにも対応。アップロードはしません。">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<link rel="alternate" hreflang="ja" href="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<link rel="alternate" hreflang="de" href="https://by19941204.github.io/health-relay/open-apple-health-export-de.html">
+<link rel="alternate" hreflang="fr" href="https://by19941204.github.io/health-relay/open-apple-health-export-fr.html">
+<link rel="alternate" hreflang="es" href="https://by19941204.github.io/health-relay/open-apple-health-export-es.html">
+<link rel="alternate" hreflang="it" href="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<link rel="alternate" hreflang="pt-BR" href="https://by19941204.github.io/health-relay/open-apple-health-export-pt-br.html">
+<link rel="alternate" hreflang="ko" href="https://by19941204.github.io/health-relay/open-apple-health-export-ko.html">
+<link rel="alternate" hreflang="nl" href="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<link rel="alternate" hreflang="pl" href="https://by19941204.github.io/health-relay/open-apple-health-export-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="Appleヘルスケアの書き出しデータ（XML）を開いてCSVに変換する無料ページ">
+<meta property="og:description" content="iPhoneのヘルスケアアプリから書き出したZIPファイルを選ぶだけで、歩数、睡眠、心拍数などをCSVの表として保存できます。とても大きなファイルにも対応。アップロードはしません。">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Appleヘルスケアの書き出しデータ（XML）を開いてCSVに変換する無料ページ","description":"iPhoneのヘルスケアアプリから書き出したZIPファイルを選ぶだけで、歩数、睡眠、心拍数などをCSVの表として保存できます。とても大きなファイルにも対応。アップロードはしません。","inLanguage":"ja","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/open-apple-health-export-ja.html"},{"@context":"https://schema.org","@type":"WebApplication","name":"Appleヘルスケアの書き出しデータ（XML）を開いてCSVに変換する無料ページ","description":"iPhoneのヘルスケアアプリから書き出したZIPファイルを選ぶだけで、歩数、睡眠、心拍数などをCSVの表として保存できます。とても大きなファイルにも対応。アップロードはしません。","url":"https://by19941204.github.io/health-relay/open-apple-health-export-ja.html","inLanguage":"ja","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,"author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]</script>
+</head>
+<body>
+<main>
+<nav><a href="ja/">HealthSend</a><a href="open-apple-health-export.html" lang="en" hreflang="en">English</a><a href="open-apple-health-export-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="open-apple-health-export-de.html" lang="de" hreflang="de">Deutsch</a><a href="open-apple-health-export-fr.html" lang="fr" hreflang="fr">Français</a><a href="open-apple-health-export-es.html" lang="es" hreflang="es">Español</a><a href="open-apple-health-export-it.html" lang="it" hreflang="it">Italiano</a><a href="open-apple-health-export-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="open-apple-health-export-ko.html" lang="ko" hreflang="ko">한국어</a><a href="open-apple-health-export-nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="open-apple-health-export-pl.html" lang="pl" hreflang="pl">Polski</a></nav>
+<h1>Appleヘルスケアの書き出しデータを開いて、表（CSV）に変換する</h1>
+<p class="soft">最終確認日：2027年1月2日。このページを作ったTomihiro Fushinoは、下のほうで紹介するiPhoneアプリ、HealthSendの開発者でもあります。</p>
+
+<section>
+<h2>結論</h2>
+<p>ヘルスケアアプリから書き出したデータは、1つの大きなXMLファイルです。人が読むためではなく、プログラムが読むためのものです。下のボタンで選ぶと、中に何が入っているかを表示し、必要な部分だけをExcel、Numbers、Google スプレッドシートで開けるCSVの表にして保存します。</p>
+<p>無料です。ファイルはアップロードされません。すべての処理を、お使いの端末のブラウザの中で行います。</p>
+</section>
+
+<section id="tool">
+<h2>ファイルを開く</h2>
+<p><input type="file" id="file" class="file" accept=".zip,.xml,application/zip,text/xml"><label for="file" class="get">ZIPまたはXMLファイルを選ぶ</label> <button type="button" id="sample" class="second">架空のデータで試す</button></p>
+<p id="state" class="soft" role="status">パソコンでは、ここにファイルをドラッグすることもできます。</p>
+<progress id="bar" max="1" value="0" hidden aria-label="Progress"></progress>
+<div id="result" hidden>
+<h3>1. どの日を、どれくらい細かく？</h3>
+<div class="options"><label>開始日 <input type="date" id="from"></label> <label>終了日 <input type="date" id="to"></label></div>
+<div class="options"><label><input type="radio" name="mode" id="daily" checked> 1日1行</label> <label><input type="radio" name="mode" id="each"> すべての記録</label></div>
+<p class="soft">日付を空欄にすると、全期間が対象になります。</p>
+<h3>2. 必要なものを保存</h3>
+<div class="wide"><table><thead><tr><th>データ</th><th>件数</th><th>最初の日と最後の日</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<noscript><p>このツールを使うにはJavaScriptが必要です。</p></noscript>
+</section>
+
+<section>
+<h2>iPhoneからファイルを書き出す方法</h2>
+<ol>
+<li>ヘルスケアアプリを開き、「概要」をタップしてから、自分の写真またはイニシャルをタップします。「概要」が見当たらないときは、先に「ブラウズ」をタップします。</li>
+<li>「すべてのヘルスケアデータを書き出す」をタップします。何年分ものデータがあると、時間がかかることがあります。</li>
+<li>ZIPファイルを「ファイル」アプリに保存するか、AirDropでパソコンに送ります。解凍する必要はありません。</li>
+</ol>
+<p>手順はAppleの<a href="https://support.apple.com/ja-jp/guide/iphone/iph5ede58c3d/ios">iPhoneユーザガイド</a>に載っています。書き出しには必ずすべてのデータが入ります。ヘルスケアアプリでは、歩数だけ、1か月分だけ、という選び方はできません。そのために上のツールがあります。</p>
+</section>
+
+<section>
+<h2>表の見方</h2>
+<ul>
+<li><strong>1日1行</strong>では、合計（sum）、平均（average）、最小（min）、最大（max）がわかります。歩数、距離、エネルギーは合計を、心拍数や体重は平均を見てください。</li>
+<li><strong>記録元ごとに行が分かれます。</strong> iPhoneとウォッチは、同じ散歩を両方で数えていることがよくあります。ヘルスケアアプリはこの重なりを取り除きますが、このページは取り除きません。行どうしを足さないでください。</li>
+<li><strong>睡眠</strong>は、段階ごとの分数を、その段階が始まった日に載せています。「InBed」（ベッドにいた時間）と睡眠の各段階も重なっています。</li>
+<li><strong>すべての記録</strong>では、開始、終了、値、単位を、iPhoneが保存したとおりに表示します。utcOffsetの列はタイムゾーンです。</li>
+</ul>
+<p>Excelで表示できるのは1,048,576行までです。ウォッチを何年か使っていると、心拍数はこれより長くなることがあります。その場合は、期間を短くするか、「1日1行」を選んでください。</p>
+</section>
+
+<section>
+<h2>なぜファイルが大きすぎて開けないのか</h2>
+<p>書き出しデータには、測定1回ごとに1行の文字が書かれます。そしてウォッチは一日中測定しています。<a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a>の例では、255MBのZIPが解凍後に6.7GBになり、本体のファイルだけで4.7GBありました。ドイツの雑誌<a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a>は、このようなファイルではExcelがほとんど固まってしまうと書いています。</p>
+<p>このページは、ファイルを少しずつ読み、一度に全部を読み込むことはありません。2027年1月2日に、私のMac miniのChromeで、架空の書き出しデータ（XML 4.7GB、1,090万件）を使って試しました。開くのに約8秒、1日ごとの歩数を保存するのにさらに約8秒でした。</p>
+<p>ZIPには、ワークアウトの経路（GPXファイル）と心電図（CSVファイル）も入っています。このページでは扱いません。必要なときはZIPを解凍してください。</p>
+</section>
+
+<section>
+<h2>ChatGPT、Claude、Geminiにデータを渡すには</h2>
+<p>書き出したデータをまるごと渡すのは、アシスタントにはたいてい多すぎます。<a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI</a>によると、ChatGPTが受け取れる文書は512MBまでですが、テキストは200万トークンまで、CSVは約50MBまでです。<a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Anthropic</a>によると、Claudeのチャットでは1ファイル500MBまでで、対応するファイルの種類にCSVはありますが、XMLとZIPはありません。</p>
+<p>小さな表のほうがうまくいきます。1種類のデータを「1日1行」で保存し、そのCSVを添付してください。その場合、データはアシスタントを運営する会社に渡り、その会社の規約で扱われます。</p>
+<p>毎日新しい数値をアシスタントに読ませたい場合は、<a href="read-apple-health-with-ai-ja.html">AIアシスタントに健康データを読ませる方法</a>をご覧ください。</p>
+</section>
+
+<section>
+<h2>どの方法が合う？</h2>
+<div class="wide"><table>
+<tr><th>やりたいこと</th><th>合う方法</th><th>料金</th></tr>
+<tr><td>値を1つだけ調べたい</td><td>ヘルスケアアプリで、そのデータを開き、下にスクロールして「すべてのデータを表示」をタップ</td><td>無料</td></tr>
+<tr><td>一度だけ、またはときどき表がほしい</td><td>このページ</td><td>無料</td></tr>
+<tr><td>CSVを自動で繰り返し作りたい</td><td>専用のアプリ。たとえば<a href="https://apps.apple.com/jp/app/id1115567069">Health Auto Export</a></td><td>7日間無料、その後は月額300円、年額1,100円、または買い切り4,000円</td></tr>
+<tr><td>自分で読む、またはアシスタントに読ませる、いつも新しいレポートがほしい</td><td><a href="ja/">HealthSend</a>（私が作っているアプリ）</td><td>30日間無料、その後は150円の買い切り</td></tr>
+<tr><td>データをAndroidスマホに持っていきたい</td><td><a href="iphone-to-android-health-data-ja.html">移るもの、移らないもの</a>をご覧ください</td><td>無料</td></tr>
+</table></div>
+<p>HealthSendは、書き出したファイルを開くことも、CSVを作ることもできません。1日ごとの数値を、テキストのレポートとして自分のGoogle ドライブかGmailに保存するアプリです。ファイルは1つにまとめるか、月ごとに1つずつ、最長10年前まで。Googleアカウントが必要です。米国、中国本土、香港、マカオ、台湾、ロシア、トルコでは販売していません。</p>
+</section>
+
+<section>
+<h2>健康データを開いても安全？</h2>
+<p>書き出したデータには、ヘルスケアアプリの中身がすべて入っています。どこで開くかには気をつけてください。変換サイトの中には、ファイルを自社のサーバーに送るものもあります。このページは送りません。</p>
+<ul>
+<li>このページから他のサーバーへの接続は、ブラウザがブロックするように設定してあります。</li>
+<li>自分で確かめられます。このページを開いてからインターネットを切り、そのあとでファイルを選んでみてください。それでも動きます。</li>
+<li>Cookie、広告、アクセス解析はありません。コードは短く、<a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">誰でも読めます</a>。</li>
+</ul>
+<p>CSVファイルは「ダウンロード」に保存されます。いらなくなったら削除してください。共用のパソコンでは特にお忘れなく。</p>
+</section>
+
+<section>
+<h2>よくある質問</h2>
+<h3>歩数だけ、または1か月分だけ書き出せますか？</h3>
+<p>ヘルスケアアプリではできません。すべて書き出してからこのページで開き、日付を選んで、歩数だけを保存してください。</p>
+<h3>iPhoneでの書き出しが終わらない、または中身が空です。どうすればいいですか？</h3>
+<p>Appleの公式な解決方法は見つかりませんでした。そのため、確実な方法はお伝えできません。iPhoneの空き容量を増やす、画面を消さずに待つ、という2つは試す価値があります。</p>
+<h3>ヘルスケアアプリより数値が多いのはなぜですか？</h3>
+<p>iPhoneとウォッチの両方が数えているためです。記録元を1つだけ見てください。上の「表の見方」でも説明しています。</p>
+<h3>iPhoneだけでも使えますか？</h3>
+<p>新しいバージョンのSafariなら使えるはずです。書き出したデータを「ファイル」アプリに保存し、ここで選んでください。ただし、私が試したのは今のところパソコンだけです。</p>
+<h3>データをヘルスケアアプリに戻せますか？</h3>
+<p>このページではできません。読むだけです。</p>
+<h3>これは医学的なアドバイスですか？</h3>
+<p>いいえ。このページは自分の記録を並べ替えるだけで、その意味については何も言いません。</p>
+</section>
+
+<footer>
+<p>HealthSendは独立したアプリです。Apple、Google、OpenAI、Anthropic、およびこのページに記載したその他の会社とは提携しておらず、承認や推奨も受けていません。iPhoneは、米国およびその他の国や地域で登録されたApple Inc.の商標です。Apple HealthはApple Inc.の商標です。iPhoneの商標は、アイホン株式会社のライセンスにもとづき使用されています。Google ドライブ、Gmail、GeminiはGoogle LLCの商標です。ChatGPTはOpenAIの商標です。ClaudeはAnthropicの商標です。ExcelはMicrosoftの商標です。その他の名称は、それぞれの権利者に帰属します。</p>
+<p>間違いを見つけた場合は、<a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>までお知らせください。<a href="privacy.html">プライバシーポリシー（英語）</a> · <a href="support.html">サポート（英語）</a> · <a href="terms.html">利用規約（英語）</a> · <a href="terms.html#ja">特定商取引法に基づく表記</a></p>
+</footer>
+</main>
+<script type="application/json" id="texts">{"reading":"ファイルを読んでいます。とても大きなファイルでは数分かかります。","found":"{k}種類、{n}件の記録が見つかりました。いちばん新しい日は{d}です。","empty":"ヘルスケアの書き出しデータですが、中に記録がありません。","save":"CSVを保存","done":"保存しました ✓","saving":"表を作っています。","saved":"{f}（{n}行）を保存しました。「ダウンロード」を見てください。","nothing":"この期間には記録がありません。別の日付を選んでください。","dates":"開始日が終了日より後になっています。日付を直してください。","excel":"Excelで表示できる行数を超えています。期間を短くするか、「1日1行」を選んでください。","badZip":"このZIPファイルは読めません。iPhoneから書き出した元のファイルを使うか、解凍してXMLファイルを選んでください。","oldBrowser":"このブラウザは古いため、ZIPファイルを開けません。解凍してXMLファイルを選んでください。","notHealth":"ヘルスケアアプリから書き出したファイルではないようです。書き出したZIPまたはXMLを選んでください。","failed":"ファイルの読み取り中に問題が起きました。もう一度お試しください。","names":{"StepCount":"歩数","DistanceWalkingRunning":"ウォーキング＋ランニングの距離","FlightsClimbed":"上った階数","ActiveEnergyBurned":"アクティブエネルギー","BasalEnergyBurned":"安静時消費エネルギー","AppleExerciseTime":"エクササイズ時間（分）","AppleStandTime":"スタンド時間（分）","Workouts":"ワークアウト","ActivityRings":"アクティビティリング","SleepAnalysis":"睡眠","HeartRate":"心拍数","RestingHeartRate":"安静時心拍数","WalkingHeartRateAverage":"歩行時平均心拍数","HeartRateVariabilitySDNN":"心拍変動","BodyMass":"体重","BodyMassIndex":"BMI","BodyFatPercentage":"体脂肪率","Height":"身長","BloodPressureSystolic":"血圧（上）","BloodPressureDiastolic":"血圧（下）","OxygenSaturation":"血中酸素","RespiratoryRate":"呼吸数","BodyTemperature":"体温","BloodGlucose":"血糖値","VO2Max":"心肺機能（最大酸素摂取量）","DistanceCycling":"自転車の距離","MindfulSession":"マインドフルネス（分）","DietaryWater":"水分"}}</script>
+<script src="export-tool.js"></script>
+</body>
+</html>

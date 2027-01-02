@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Aprire l’esportazione di Apple Salute (export.xml) e salvarla in CSV, gratis, nel browser</title>
+<meta name="description" content="Scegli il file ZIP esportato dall’app Salute dell’iPhone e salva passi, sonno o frequenza cardiaca come tabella CSV. Funziona anche con file molto grandi. Non viene caricato nulla.">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<link rel="alternate" hreflang="ja" href="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<link rel="alternate" hreflang="de" href="https://by19941204.github.io/health-relay/open-apple-health-export-de.html">
+<link rel="alternate" hreflang="fr" href="https://by19941204.github.io/health-relay/open-apple-health-export-fr.html">
+<link rel="alternate" hreflang="es" href="https://by19941204.github.io/health-relay/open-apple-health-export-es.html">
+<link rel="alternate" hreflang="it" href="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<link rel="alternate" hreflang="pt-BR" href="https://by19941204.github.io/health-relay/open-apple-health-export-pt-br.html">
+<link rel="alternate" hreflang="ko" href="https://by19941204.github.io/health-relay/open-apple-health-export-ko.html">
+<link rel="alternate" hreflang="nl" href="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<link rel="alternate" hreflang="pl" href="https://by19941204.github.io/health-relay/open-apple-health-export-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="Aprire l’esportazione di Apple Salute (export.xml) e salvarla in CSV, gratis, nel browser">
+<meta property="og:description" content="Scegli il file ZIP esportato dall’app Salute dell’iPhone e salva passi, sonno o frequenza cardiaca come tabella CSV. Funziona anche con file molto grandi. Non viene caricato nulla.">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Aprire l’esportazione di Apple Salute (export.xml) e salvarla in CSV, gratis, nel browser","description":"Scegli il file ZIP esportato dall’app Salute dell’iPhone e salva passi, sonno o frequenza cardiaca come tabella CSV. Funziona anche con file molto grandi. Non viene caricato nulla.","inLanguage":"it","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/open-apple-health-export-it.html"},{"@context":"https://schema.org","@type":"WebApplication","name":"Aprire l’esportazione di Apple Salute (export.xml) e salvarla in CSV, gratis, nel browser","description":"Scegli il file ZIP esportato dall’app Salute dell’iPhone e salva passi, sonno o frequenza cardiaca come tabella CSV. Funziona anche con file molto grandi. Non viene caricato nulla.","url":"https://by19941204.github.io/health-relay/open-apple-health-export-it.html","inLanguage":"it","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,"author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]</script>
+</head>
+<body>
+<main>
+<nav><a href="it/">HealthSend</a><a href="open-apple-health-export.html" lang="en" hreflang="en">English</a><a href="open-apple-health-export-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="open-apple-health-export-ja.html" lang="ja" hreflang="ja">日本語</a><a href="open-apple-health-export-de.html" lang="de" hreflang="de">Deutsch</a><a href="open-apple-health-export-fr.html" lang="fr" hreflang="fr">Français</a><a href="open-apple-health-export-es.html" lang="es" hreflang="es">Español</a><a href="open-apple-health-export-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="open-apple-health-export-ko.html" lang="ko" hreflang="ko">한국어</a><a href="open-apple-health-export-nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="open-apple-health-export-pl.html" lang="pl" hreflang="pl">Polski</a></nav>
+<h1>Aprire l’esportazione dell’app Salute e salvarla come tabella (CSV)</h1>
+<p class="soft">Ultima verifica: 2 gennaio 2027. Pagina creata da Tomihiro Fushino. Anche HealthSend, un’app per iPhone citata più sotto, l’ho sviluppata io.</p>
+
+<section>
+<h2>In breve</h2>
+<p>L’esportazione dell’app Salute è un unico grande file XML. È fatto per i programmi, non per essere letto. Sceglilo qui sotto: questa pagina mostra che cosa contiene e salva la parte che vuoi come tabella CSV per Excel, Numbers o Fogli Google.</p>
+<p>È gratis e il tuo file non viene caricato. Il browser fa tutto il lavoro sul tuo dispositivo.</p>
+</section>
+
+<section id="tool">
+<h2>Apri il file</h2>
+<p><input type="file" id="file" class="file" accept=".zip,.xml,application/zip,text/xml"><label for="file" class="get">Scegli il file ZIP o XML</label> <button type="button" id="sample" class="second">Prova con dati inventati</button></p>
+<p id="state" class="soft" role="status">Su un computer puoi anche trascinare qui il file.</p>
+<progress id="bar" max="1" value="0" hidden aria-label="Progress"></progress>
+<div id="result" hidden>
+<h3>1. Quali giorni, e con quanto dettaglio?</h3>
+<div class="options"><label>Dal <input type="date" id="from"></label> <label>al <input type="date" id="to"></label></div>
+<div class="options"><label><input type="radio" name="mode" id="daily" checked> Una riga per giorno</label> <label><input type="radio" name="mode" id="each"> Ogni singola voce</label></div>
+<p class="soft">Lascia vuote le date per avere tutto.</p>
+<h3>2. Salva quello che ti serve</h3>
+<div class="wide"><table><thead><tr><th>Dati</th><th>Voci</th><th>Primo e ultimo giorno</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<noscript><p>Questo strumento richiede JavaScript.</p></noscript>
+</section>
+
+<section>
+<h2>Come ottenere il file dall’iPhone</h2>
+<ol>
+<li>Apri l’app Salute e tocca Riepilogo, poi la tua foto o le tue iniziali. Se non vedi Riepilogo, tocca prima Sfoglia.</li>
+<li>Tocca “Esporta tutti i dati sanitari”. Con anni di dati può volerci un po’.</li>
+<li>Salva il file ZIP nell’app File o invialo al computer con AirDrop. Non serve decomprimerlo.</li>
+</ol>
+<p>Apple descrive i passaggi nel <a href="https://support.apple.com/it-it/guide/iphone/iph5ede58c3d/ios">Manuale utente di iPhone</a>. L’esportazione contiene sempre tutto. Nell’app Salute non puoi scegliere solo i passi o solo un mese. Per questo c’è lo strumento qui sopra.</p>
+</section>
+
+<section>
+<h2>Come leggere la tabella</h2>
+<ul>
+<li><strong>Una riga per giorno</strong> ti dà la somma (sum), la media (average), il valore più basso (min) e quello più alto (max). Usa la somma per passi, distanza o energia. Usa la media per la frequenza cardiaca o il peso.</li>
+<li><strong>Ogni fonte ha la sua riga.</strong> Un iPhone e un orologio contano spesso la stessa camminata. L’app Salute toglie questo doppione. Questa pagina no, quindi non sommare le righe.</li>
+<li><strong>Il sonno</strong> è elencato per fase, in minuti, nel giorno in cui la fase è iniziata. Anche “InBed” (a letto) e le fasi del sonno si sovrappongono.</li>
+<li><strong>Ogni singola voce</strong> riporta inizio, fine, valore e unità così come li ha salvati l’iPhone. La colonna utcOffset indica il fuso orario.</li>
+</ul>
+<p>Excel mostra al massimo 1.048.576 righe. La frequenza cardiaca di alcuni anni con un orologio può superarle. In quel caso scegli un periodo più breve o una riga per giorno.</p>
+</section>
+
+<section>
+<h2>Perché il file è troppo grande da aprire?</h2>
+<p>L’esportazione scrive una riga di testo per ogni misurazione, e un orologio misura tutto il giorno. In un esempio di <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a>, uno ZIP di 255 MB è diventato di 6,7 GB una volta decompresso, e solo il file principale era di 4,7 GB. La rivista tedesca <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a> scrive che con file del genere Excel quasi si blocca.</p>
+<p>Questa pagina legge il file a piccoli pezzi e non lo carica mai tutto insieme. Il 2 gennaio 2027 l’ho provata in Chrome sul mio Mac mini con un’esportazione inventata: 4,7 GB di XML con 10,9 milioni di voci. Per aprirla ci sono voluti circa 8 secondi, e altri 8 per salvare i passi per giorno.</p>
+<p>Lo ZIP contiene anche i percorsi degli allenamenti come file GPX e gli ECG come file CSV. Questa pagina li tralascia. Decomprimi lo ZIP per averli.</p>
+</section>
+
+<section>
+<h2>Come dare i dati a ChatGPT, Claude o Gemini</h2>
+<p>L’esportazione completa di solito è troppo per un assistente. Secondo <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI</a>, ChatGPT accetta documenti fino a 512 MB, ma solo 2 milioni di token di testo, e circa 50 MB per un file CSV. Secondo <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Anthropic</a>, Claude accetta file fino a 500 MB in una chat, e il suo elenco di formati cita il CSV ma non XML né ZIP.</p>
+<p>Una piccola tabella funziona meglio. Salva un solo tipo di dati con una riga per giorno e allega quel file CSV. L’azienda che gestisce l’assistente riceve così questi dati secondo le proprie condizioni.</p>
+<p>Se vuoi che il tuo assistente abbia numeri nuovi ogni giorno, leggi <a href="read-apple-health-with-ai-it.html">come far leggere a un assistente i tuoi dati sulla salute</a>.</p>
+</section>
+
+<section>
+<h2>Quale soluzione fa per te?</h2>
+<div class="wide"><table>
+<tr><th>Vuoi</th><th>Una buona soluzione</th><th>Costo</th></tr>
+<tr><td>Cercare un solo valore</td><td>Nell’app Salute: apri il tipo di dati, scorri verso il basso e tocca “Mostra tutti i dati”</td><td>Gratis</td></tr>
+<tr><td>Una tabella una volta, o ogni tanto</td><td>Questa pagina</td><td>Gratis</td></tr>
+<tr><td>File CSV creati più volte in automatico</td><td>Un’app apposita, come <a href="https://apps.apple.com/it/app/id1115567069">Health Auto Export</a></td><td>1,99 € al mese, 7,99 € all’anno o 29,99 € una sola volta, dopo 7 giorni gratis</td></tr>
+<tr><td>Un report da leggere, o per il tuo assistente, sempre aggiornato</td><td><a href="it/">HealthSend</a>, l’app che sviluppo io</td><td>Gratis per 30 giorni, poi 0,99 € o il prezzo del tuo Paese, una sola volta</td></tr>
+<tr><td>Portare i dati su un telefono Android</td><td>Leggi <a href="iphone-to-android-health-data.html" hreflang="en">che cosa passa e che cosa no</a> (in inglese)</td><td>Gratis</td></tr>
+</table></div>
+<p>HealthSend non può aprire un file di esportazione e non crea CSV. Salva valori giornalieri come report di testo nel tuo Google Drive o Gmail, in un solo file o con un file per ogni mese, fino a 10 anni indietro. Serve un account Google. Non è in vendita negli Stati Uniti, in Cina continentale, a Hong Kong, a Macao, a Taiwan, in Russia e in Turchia.</p>
+</section>
+
+<section>
+<h2>È sicuro per i miei dati sulla salute?</h2>
+<p>L’esportazione contiene tutto ciò che c’è nell’app Salute, quindi fai attenzione a dove la apri. Alcuni siti di conversione inviano il tuo file al loro server. Questa pagina no:</p>
+<ul>
+<li>La pagina è impostata in modo che il browser blocchi le connessioni verso qualsiasi altro server.</li>
+<li>Puoi verificarlo: carica questa pagina, disattiva la connessione a internet e poi scegli il file. Funziona lo stesso.</li>
+<li>Non ci sono cookie, pubblicità o statistiche. Il codice è breve e <a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">chiunque può leggerlo</a>.</li>
+</ul>
+<p>Il file CSV finisce nei download. Eliminalo quando non ti serve più, soprattutto su un computer condiviso.</p>
+</section>
+
+<section>
+<h2>Domande e risposte</h2>
+<h3>Posso esportare solo i passi o solo un mese?</h3>
+<p>Nell’app Salute no. Esporta tutto, apri il file qui, scegli i giorni e salva solo i passi.</p>
+<h3>L’esportazione sul mio iPhone si blocca o resta vuota. Che cosa posso fare?</h3>
+<p>Non ho trovato una soluzione ufficiale di Apple, quindi non posso prometterne una. Vale la pena provare con abbastanza spazio libero sull’iPhone e con lo schermo sempre acceso.</p>
+<h3>Perché i numeri sono più alti che nell’app Salute?</h3>
+<p>Perché iPhone e orologio contano entrambi. Guarda una sola fonte. Lo spiego sopra, in “Come leggere la tabella”.</p>
+<h3>Funziona direttamente sull’iPhone?</h3>
+<p>Dovrebbe, con una versione aggiornata di Safari: salva l’esportazione nell’app File e sceglila qui. Finora ho provato questa pagina solo su un computer.</p>
+<h3>Posso rimettere i dati nell’app Salute?</h3>
+<p>No, non con questa pagina. Legge soltanto.</p>
+<h3>È un parere medico?</h3>
+<p>No. La pagina ordina i tuoi dati e non dice nulla sul loro significato.</p>
+</section>
+
+<footer>
+<p>HealthSend è un’app indipendente. Non è affiliata ad Apple, Google, OpenAI, Anthropic o alle altre aziende citate qui, né approvata o sponsorizzata da loro. iPhone è un marchio di Apple Inc., registrato negli Stati Uniti e in altri Paesi e regioni. Apple Health è un marchio di Apple Inc. Google Drive, Gmail e Gemini sono marchi di Google LLC. ChatGPT è un marchio di OpenAI. Claude è un marchio di Anthropic. Excel è un marchio di Microsoft. Gli altri nomi appartengono ai rispettivi proprietari.</p>
+<p>Hai trovato un errore? Scrivi a <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>. <a href="privacy.html">Informativa sulla privacy</a> · <a href="support.html">Assistenza</a> · <a href="terms.html">Condizioni d’uso</a> (in inglese)</p>
+</footer>
+</main>
+<script type="application/json" id="texts">{"reading":"Lettura del file in corso. Con i file molto grandi servono alcuni minuti.","found":"Trovate {n} voci di {k} tipi. Giorno più recente: {d}.","empty":"Il file è un’esportazione di Salute, ma non contiene dati.","save":"Salva CSV","done":"Salvato ✓","saving":"Creazione della tabella in corso.","saved":"Salvato {f} con {n} righe. Lo trovi nei download.","nothing":"In questi giorni non c’è nulla. Scegli altre date.","dates":"La prima data è successiva alla seconda. Correggile.","excel":"È più di quanto Excel possa mostrare. Scegli meno giorni o una riga per giorno.","badZip":"Impossibile leggere questo file ZIP. Usa il file originale dell’iPhone, oppure decomprimilo e scegli il file XML.","oldBrowser":"Questo browser è troppo vecchio per aprire i file ZIP. Decomprimi il file e scegli il file XML.","notHealth":"Non sembra un’esportazione dell’app Salute. Scegli il file ZIP o XML dell’esportazione.","failed":"Qualcosa è andato storto durante la lettura del file. Riprova.","names":{"StepCount":"Passi","DistanceWalkingRunning":"Distanza a piedi e di corsa","FlightsClimbed":"Piani saliti","ActiveEnergyBurned":"Energia attiva","BasalEnergyBurned":"Energia a riposo","AppleExerciseTime":"Minuti di esercizio","AppleStandTime":"Minuti in piedi","Workouts":"Allenamenti","ActivityRings":"Anelli Attività","SleepAnalysis":"Sonno","HeartRate":"Frequenza cardiaca","RestingHeartRate":"Frequenza cardiaca a riposo","WalkingHeartRateAverage":"Battito in camminata","HeartRateVariabilitySDNN":"Variabilità della frequenza cardiaca","BodyMass":"Peso","BodyMassIndex":"Indice di massa corporea","BodyFatPercentage":"Grasso corporeo","Height":"Altezza","BloodPressureSystolic":"Pressione, valore massimo","BloodPressureDiastolic":"Pressione, valore minimo","OxygenSaturation":"Ossigeno nel sangue","RespiratoryRate":"Frequenza respiratoria","BodyTemperature":"Temperatura corporea","BloodGlucose":"Glicemia","VO2Max":"Capacità cardiorespiratoria (VO2max)","DistanceCycling":"Distanza in bici","MindfulSession":"Minuti di consapevolezza","DietaryWater":"Acqua"}}</script>
+<script src="export-tool.js"></script>
+</body>
+</html>

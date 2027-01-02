@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>打开 Apple“健康”导出的 XML 文件，免费存成 CSV 表格</title>
+<meta name="description" content="选择 iPhone“健康”App 导出的 ZIP 文件，把步数、睡眠、心率等存成 CSV 表格。很大的文件也能打开。文件不会上传。">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<link rel="alternate" hreflang="ja" href="https://by19941204.github.io/health-relay/open-apple-health-export-ja.html">
+<link rel="alternate" hreflang="de" href="https://by19941204.github.io/health-relay/open-apple-health-export-de.html">
+<link rel="alternate" hreflang="fr" href="https://by19941204.github.io/health-relay/open-apple-health-export-fr.html">
+<link rel="alternate" hreflang="es" href="https://by19941204.github.io/health-relay/open-apple-health-export-es.html">
+<link rel="alternate" hreflang="it" href="https://by19941204.github.io/health-relay/open-apple-health-export-it.html">
+<link rel="alternate" hreflang="pt-BR" href="https://by19941204.github.io/health-relay/open-apple-health-export-pt-br.html">
+<link rel="alternate" hreflang="ko" href="https://by19941204.github.io/health-relay/open-apple-health-export-ko.html">
+<link rel="alternate" hreflang="nl" href="https://by19941204.github.io/health-relay/open-apple-health-export-nl.html">
+<link rel="alternate" hreflang="pl" href="https://by19941204.github.io/health-relay/open-apple-health-export-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/open-apple-health-export.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="打开 Apple“健康”导出的 XML 文件，免费存成 CSV 表格">
+<meta property="og:description" content="选择 iPhone“健康”App 导出的 ZIP 文件，把步数、睡眠、心率等存成 CSV 表格。很大的文件也能打开。文件不会上传。">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/open-apple-health-export-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"打开 Apple“健康”导出的 XML 文件，免费存成 CSV 表格","description":"选择 iPhone“健康”App 导出的 ZIP 文件，把步数、睡眠、心率等存成 CSV 表格。很大的文件也能打开。文件不会上传。","inLanguage":"zh-Hans","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/open-apple-health-export-zh.html"},{"@context":"https://schema.org","@type":"WebApplication","name":"打开 Apple“健康”导出的 XML 文件，免费存成 CSV 表格","description":"选择 iPhone“健康”App 导出的 ZIP 文件，把步数、睡眠、心率等存成 CSV 表格。很大的文件也能打开。文件不会上传。","url":"https://by19941204.github.io/health-relay/open-apple-health-export-zh.html","inLanguage":"zh-Hans","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,"author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]</script>
+</head>
+<body>
+<main>
+<nav><a href="zh/">HealthSend</a><a href="open-apple-health-export.html" lang="en" hreflang="en">English</a><a href="open-apple-health-export-ja.html" lang="ja" hreflang="ja">日本語</a><a href="open-apple-health-export-de.html" lang="de" hreflang="de">Deutsch</a><a href="open-apple-health-export-fr.html" lang="fr" hreflang="fr">Français</a><a href="open-apple-health-export-es.html" lang="es" hreflang="es">Español</a><a href="open-apple-health-export-it.html" lang="it" hreflang="it">Italiano</a><a href="open-apple-health-export-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="open-apple-health-export-ko.html" lang="ko" hreflang="ko">한국어</a><a href="open-apple-health-export-nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="open-apple-health-export-pl.html" lang="pl" hreflang="pl">Polski</a></nav>
+<h1>打开 Apple“健康”的导出文件，存成表格（CSV）</h1>
+<p class="soft">最后核对：2027 年 1 月 2 日。作者：Tomihiro Fushino。下面提到的 iPhone App HealthSend 也是我做的。</p>
+
+<section>
+<h2>简单说</h2>
+<p>“健康”App 导出的是一个很大的 XML 文件，是给程序读的，不是给人看的。在下面选择这个文件，本页会告诉你里面有什么，并把你要的部分存成 CSV 表格，可以用 Excel、Numbers 或 Google 表格打开。</p>
+<p>免费，而且文件不会上传。全部工作都由浏览器在你自己的设备上完成。</p>
+</section>
+
+<section id="tool">
+<h2>打开文件</h2>
+<p><input type="file" id="file" class="file" accept=".zip,.xml,application/zip,text/xml"><label for="file" class="get">选择 ZIP 或 XML 文件</label> <button type="button" id="sample" class="second">用虚构的数据试一试</button></p>
+<p id="state" class="soft" role="status">在电脑上，也可以把文件拖到这里。</p>
+<progress id="bar" max="1" value="0" hidden aria-label="Progress"></progress>
+<div id="result" hidden>
+<h3>1. 要哪些天？要多详细？</h3>
+<div class="options"><label>从 <input type="date" id="from"></label> <label>到 <input type="date" id="to"></label></div>
+<div class="options"><label><input type="radio" name="mode" id="daily" checked> 每天一行</label> <label><input type="radio" name="mode" id="each"> 每一条记录</label></div>
+<p class="soft">日期留空，就是全部时间。</p>
+<h3>2. 保存你要的数据</h3>
+<div class="wide"><table><thead><tr><th>数据</th><th>条数</th><th>第一天和最后一天</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<noscript><p>这个工具需要 JavaScript。</p></noscript>
+</section>
+
+<section>
+<h2>怎样从 iPhone 拿到这个文件</h2>
+<ol>
+<li>打开“健康”App，轻点“摘要”，再轻点你的头像或姓名首字母。如果没看到“摘要”，先轻点“浏览”。</li>
+<li>轻点“导出所有健康数据”。数据有很多年的话，要等一会儿。</li>
+<li>把 ZIP 文件存到“文件”App，或者用隔空投送发到电脑。不需要解压。</li>
+</ol>
+<p>Apple 在<a href="https://support.apple.com/zh-cn/guide/iphone/iph5ede58c3d/ios">《iPhone 使用手册》</a>里写了具体步骤。导出的总是全部数据，在“健康”App 里不能只选步数，也不能只选一个月。上面的工具就是为了解决这个问题。</p>
+</section>
+
+<section>
+<h2>怎样看这张表</h2>
+<ul>
+<li><strong>每天一行</strong>会给出总和（sum）、平均（average）、最低（min）和最高（max）。步数、距离、能量看总和；心率、体重看平均。</li>
+<li><strong>每个来源各占一行。</strong>iPhone 和手表常常会把同一段路各记一次。“健康”App 会去掉重复的部分，本页不会，所以不要把这几行加起来。</li>
+<li><strong>睡眠</strong>按阶段列出分钟数，记在这个阶段开始的那一天。“InBed”（在床上）和各个睡眠阶段也有重叠。</li>
+<li><strong>每一条记录</strong>会列出开始、结束、数值和单位，和 iPhone 保存的一样。utcOffset 这一列是时区。</li>
+</ul>
+<p>Excel 最多显示 1,048,576 行。戴了几年手表的话，心率可能超过这个数。这时请选短一点的时间，或者选“每天一行”。</p>
+</section>
+
+<section>
+<h2>为什么文件大得打不开？</h2>
+<p>导出时，每测量一次就写一行文字，而手表全天都在测量。在 <a href="https://tidbits.com/2026/10/23/what-apple-health-data-revealed-about-my-cycling-crash/">TidBITS</a> 的一个例子里，255 MB 的 ZIP 解压后有 6.7 GB，光主文件就有 4.7 GB。德国杂志 <a href="https://www.macwelt.de/article/2279875/apple-health-daten-exportieren.html">Macwelt</a> 写道，Excel 打开这样的文件几乎会卡死。</p>
+<p>本页一小段一小段地读文件，不会一次全部读进来。2027 年 1 月 2 日，我在自己的 Mac mini 上用 Chrome 测试过一份虚构的导出文件：4.7 GB 的 XML，1,090 万条记录。打开用了约 8 秒，保存每天的步数又用了约 8 秒。</p>
+<p>ZIP 里还有体能训练路线（GPX 文件）和心电图（CSV 文件）。本页不处理它们，需要的话请解压 ZIP。</p>
+</section>
+
+<section>
+<h2>怎样把数据交给 ChatGPT、Claude 或 Gemini</h2>
+<p>整份导出文件对助手来说通常太大。据 <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI</a> 说，ChatGPT 的文档上限是 512 MB，但文字最多 200 万个 token，CSV 文件约 50 MB。据 <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Anthropic</a> 说，在 Claude 的聊天里，一个文件最大 500 MB；支持的文件类型里有 CSV，没有 XML 和 ZIP。</p>
+<p>小表格更好用。选一种数据，按“每天一行”保存，再把这个 CSV 文件附上。这样，助手背后的公司会收到这些数据，并按它自己的条款处理。</p>
+<p>如果想让助手每天都看到新数据，请看<a href="read-apple-health-with-ai-zh.html">怎样让 AI 助手读取你的健康数据</a>。</p>
+</section>
+
+<section>
+<h2>哪种方法适合你？</h2>
+<div class="wide"><table>
+<tr><th>你想要</th><th>合适的方法</th><th>费用</th></tr>
+<tr><td>查一个数值</td><td>在“健康”App 里打开这种数据，向下滚动，轻点“显示所有数据”</td><td>免费</td></tr>
+<tr><td>只要一次，或者偶尔要一张表</td><td>本页</td><td>免费</td></tr>
+<tr><td>自动反复生成 CSV 文件</td><td>专门的 App，例如 <a href="https://apps.apple.com/jp/app/id1115567069">Health Auto Export</a></td><td>先免费 7 天，之后每月 300 日元，每年 1,100 日元，或一次性 4,000 日元</td></tr>
+<tr><td>一份一直更新的报告，自己看或者给助手看</td><td><a href="zh/">HealthSend</a>，我做的 App</td><td>免费 30 天，之后一次性支付 0.99 美元或当地价格</td></tr>
+<tr><td>把数据带到安卓手机</td><td>请看<a href="iphone-to-android-health-data.html" hreflang="en">哪些能转过去，哪些不能</a>（英文）</td><td>免费</td></tr>
+</table></div>
+<p>HealthSend 不能打开导出文件，也不生成 CSV。它把每天的数据写成文字报告，存到你自己的 Google 云端硬盘或 Gmail，可以是一个文件，也可以每个月一个文件，最多往前 10 年。需要 Google 账号。不在美国、中国大陆、香港、澳门、台湾、俄罗斯和土耳其销售。</p>
+</section>
+
+<section>
+<h2>我的健康数据安全吗？</h2>
+<p>导出文件里有“健康”App 的全部内容，所以在哪里打开它要小心。有些转换网站会把你的文件传到他们的服务器。本页不会：</p>
+<ul>
+<li>本页的设置会让浏览器阻止它连接任何其他服务器。</li>
+<li>你可以自己试：打开本页，断开网络，再选择文件。它照样能用。</li>
+<li>没有 Cookie，没有广告，没有统计。代码很短，<a href="https://github.com/by19941204/health-relay/blob/main/export-tool.js">谁都可以看</a>。</li>
+</ul>
+<p>CSV 文件会存到“下载”里。不需要了请删掉，在公用电脑上尤其要记得。</p>
+</section>
+
+<section>
+<h2>常见问题</h2>
+<h3>能只导出步数，或者只导出一个月吗？</h3>
+<p>在“健康”App 里不能。请先导出全部，在这里打开，选好日期，只保存步数。</p>
+<h3>iPhone 上导出时卡住，或者导出的文件是空的，怎么办？</h3>
+<p>我没有找到 Apple 的官方解决办法，所以不能保证。可以试试：给 iPhone 留出足够的空间，导出时让屏幕一直亮着。</p>
+<h3>为什么数字比“健康”App 里的大？</h3>
+<p>因为 iPhone 和手表都在记。只看一个来源就行，见上面的“怎样看这张表”。</p>
+<h3>直接在 iPhone 上能用吗？</h3>
+<p>较新版本的 Safari 应该可以：先把导出文件存到“文件”App，再在这里选择。不过到目前为止，我只在电脑上测试过。</p>
+<h3>能把数据放回“健康”App 吗？</h3>
+<p>不能。本页只读取。</p>
+<h3>这是医疗建议吗？</h3>
+<p>不是。本页只整理你自己的记录，不说明它们代表什么。</p>
+</section>
+
+<footer>
+<p>HealthSend 是独立的 App，与 Apple、Google、OpenAI、Anthropic 以及本页提到的其他公司没有关联，也未获得它们的认可。iPhone 是 Apple Inc. 在美国以及其他国家和地区注册的商标。Apple Health 是 Apple Inc. 的商标。Google 云端硬盘（Google Drive）、Gmail 和 Gemini 是 Google LLC 的商标。ChatGPT 是 OpenAI 的商标。Claude 是 Anthropic 的商标。Excel 是 Microsoft 的商标。其他名称归各自的所有者所有。</p>
+<p>发现错误？请写信到 <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>。<a href="privacy.html#zh">隐私政策</a> · <a href="support.html#zh">支持</a> · <a href="terms.html#zh">使用条款</a></p>
+</footer>
+</main>
+<script type="application/json" id="texts">{"reading":"正在读取文件。很大的文件要几分钟。","found":"找到 {k} 种数据，共 {n} 条。最新的一天是 {d}。","empty":"这是“健康”的导出文件，但里面没有数据。","save":"保存 CSV","done":"已保存 ✓","saving":"正在制作表格。","saved":"已保存 {f}，共 {n} 行。请到“下载”里找。","nothing":"这些天没有数据。请换别的日期。","dates":"开始日期比结束日期晚，请改一下。","excel":"行数超过了 Excel 能显示的上限。请少选几天，或者选“每天一行”。","badZip":"这个 ZIP 文件读不了。请用 iPhone 导出的原文件，或者解压后选择 XML 文件。","oldBrowser":"这个浏览器太旧，打不开 ZIP 文件。请解压后选择 XML 文件。","notHealth":"这不像“健康”App 导出的文件。请选择导出的 ZIP 或 XML 文件。","failed":"读取文件时出了问题，请再试一次。","names":{"StepCount":"步数","DistanceWalkingRunning":"步行 + 跑步距离","FlightsClimbed":"已爬楼层","ActiveEnergyBurned":"活动能量","BasalEnergyBurned":"静息能量","AppleExerciseTime":"锻炼分钟数","AppleStandTime":"站立分钟数","Workouts":"体能训练","ActivityRings":"活动圆环","SleepAnalysis":"睡眠","HeartRate":"心率","RestingHeartRate":"静息心率","WalkingHeartRateAverage":"步行心率","HeartRateVariabilitySDNN":"心率变异性","BodyMass":"体重","BodyMassIndex":"身体质量指数","BodyFatPercentage":"体脂率","Height":"身高","BloodPressureSystolic":"血压（高压）","BloodPressureDiastolic":"血压（低压）","OxygenSaturation":"血氧","RespiratoryRate":"呼吸频率","BodyTemperature":"体温","BloodGlucose":"血糖","VO2Max":"有氧适能（最大摄氧量）","DistanceCycling":"骑行距离","MindfulSession":"正念分钟数","DietaryWater":"水"}}</script>
+<script src="export-tool.js"></script>
+</body>
+</html>
