@@ -17,6 +17,12 @@ You pick one of three:
 
 The report updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.
 
+## Free tool: open an Apple Health export
+
+[Open export.zip or export.xml in your browser and save it as CSV](https://by19941204.github.io/health-relay/open-apple-health-export.html). It works without the app, reads files of several gigabytes, and uploads nothing. The code is in [export-tool.js](export-tool.js).
+
+More guides: [moving from iPhone to Android](https://by19941204.github.io/health-relay/iphone-to-android-health-data.html) · [health data for your doctor, outside the US](https://by19941204.github.io/health-relay/health-data-for-your-doctor.html)
+
 ## What it doesn't do
 
 - No CSV, GPX or Google Sheets, and no sending at a fixed time.

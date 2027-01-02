@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you transfer Apple Health data to Android? What moves and what doesn't</title>
+<meta name="description" content="The normal phone transfer leaves your iPhone&#x27;s health data behind. What to save before you erase the iPhone, which free ways exist, and where they stop.">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/iphone-to-android-health-data.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="Can you transfer Apple Health data to Android? What moves and what doesn&#x27;t">
+<meta property="og:description" content="The normal phone transfer leaves your iPhone&#x27;s health data behind. What to save before you erase the iPhone, which free ways exist, and where they stop.">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/iphone-to-android-health-data.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Can you transfer Apple Health data to Android? What moves and what doesn't","description":"The normal phone transfer leaves your iPhone's health data behind. What to save before you erase the iPhone, which free ways exist, and where they stop.","inLanguage":"en","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/iphone-to-android-health-data.html"}</script>
+</head>
+<body>
+<main>
+<nav><a href="./">HealthSend</a></nav>
+<h1>Can you transfer Apple Health data to Android?</h1>
+<p class="soft">Last checked on 2 January 2027. Written by Tomihiro Fushino, who makes HealthSend, an iPhone app named further down.</p>
+
+<section>
+<h2>Short answer</h2>
+<p>Not with the normal phone transfer. Google lists health data among the things that <a href="https://support.google.com/android/answer/13626960?hl=en-GB">won't move to your new device</a>. Apple's page about <a href="https://support.apple.com/en-gb/126058">moving to Android</a> doesn't mention health data at all.</p>
+<p>So save it yourself <strong>before you erase, sell or return the iPhone</strong>. The full export is free and takes a few taps. Some of the data can then be used on Android, but I found no way that moves everything into Samsung Health or Google Health.</p>
+</section>
+
+<section>
+<h2>Do this before you give the iPhone away</h2>
+<ol>
+<li>Open the Health app and tap Summary, then your picture or initials. If you don't see Summary, tap Browse first.</li>
+<li>Tap Export All Health Data. With years of data this can take a while.</li>
+<li>Save the ZIP file somewhere outside the iPhone, for example on your computer.</li>
+<li>Check that it opens. You can do this with my <a href="open-apple-health-export.html">free page for opening the export</a>. It shows what is in the file and the first and last day. Your file isn't uploaded.</li>
+<li>Only then erase the iPhone.</li>
+</ol>
+<p>Apple describes the export in the <a href="https://support.apple.com/en-gb/guide/iphone/iph5ede58c3d/ios">iPhone User Guide</a>. If you can keep the old iPhone, that helps too: your records stay in its Health app.</p>
+</section>
+
+<section>
+<h2>The ways compared</h2>
+<div class="wide"><table>
+<tr><th>Way</th><th>What you get</th><th>How far back</th><th>Usable in an Android app?</th><th>Cost</th></tr>
+<tr><td>Export from the Health app</td><td>Everything, as one large XML file</td><td>All of it</td><td>Only in an app that can import it</td><td>Free</td></tr>
+<tr><td>Google Health on the iPhone</td><td>Steps, sleep, heart rate, weight, workouts and more in your Google Health account</td><td>Three months</td><td>It is Google's own account. I haven't tested what then appears on Android.</td><td>Free app, with in-app purchases</td></tr>
+<tr><td>OpenVitals on the Android phone</td><td>Imports the export file on your new phone</td><td>I found no limit in its description</td><td>Yes, in OpenVitals. Other apps may see only part.</td><td>Free</td></tr>
+<tr><td>HealthSend on the iPhone</td><td>A readable text file for every month in your Google Drive</td><td>Up to 10 years</td><td>No. It is for reading.</td><td>Free for 30 days</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Way 1: Google Health, for the last three months</h2>
+<p>Google's health app also exists for the iPhone. It can read data from Apple Health and stores it in your Google Health account. Install it on the iPhone, sign in with the Google Account that you use on the new phone, and connect Apple Health under Connections.</p>
+<p>The limit: Google says it <a href="https://support.google.com/googlehealth/answer/17037331?hl=en">currently reads three months of history</a>, and that more will come later. I haven't tested this way.</p>
+</section>
+
+<section>
+<h2>Way 2: OpenVitals, for the full export</h2>
+<p><a href="https://f-droid.org/en/packages/tech.mmarca.openvitals/">OpenVitals</a> is a free, open-source app for Android. Its description says that it imports Apple Health exports. It works with Health Connect, the place where Android apps share health data. I haven't tested it. Know this before you start:</p>
+<ul>
+<li>The link goes to F-Droid, a catalogue of open-source apps, not to Google Play. Your phone may ask you to allow the installation.</li>
+<li>A very large export can fail. In one <a href="https://codeberg.org/OpenVitals/android-app/issues/81">report from 2026</a>, a file of 220 MB ran out of memory. The developer has worked on this since.</li>
+<li>Keep the original ZIP file, even if the import seems to work.</li>
+</ul>
+</section>
+
+<section>
+<h2>Will my old data show up in Samsung Health?</h2>
+<p>Don't count on it. I found no import for Apple Health files in Samsung Health. Samsung says that its app <a href="https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect">shares data with Health Connect in both directions</a>. But Google says that an app you connect to Health Connect can see <a href="https://support.google.com/android/answer/12201227?hl=en-GB">only the last 30 days and everything new</a>. Samsung doesn't say that its app takes over years of older data.</p>
+<p>A practical way is to start fresh in the new app and keep the old years as a file.</p>
+</section>
+
+<section>
+<h2>If you mainly want to look things up later</h2>
+<p>You may not need the old numbers inside an app. You may only want to know what you weighed in 2023, or how you slept last spring. Then a readable copy is enough, and you can open it on any phone or computer.</p>
+<ul>
+<li><strong>As tables, free:</strong> open the export with <a href="open-apple-health-export.html">my free page</a> and save steps, sleep, weight and others as CSV files.</li>
+<li><strong>As text, one file for every month:</strong> <a href="./">HealthSend</a>, the app I make, saves this in your own Google Drive, up to 10 years back, as far as the app can read data in Health. Install it while you still have the iPhone, choose the folder with every month, and keep the app open until the earlier months are there. Saving is free for 30 days, so a copy before the move costs nothing.</li>
+</ul>
+<p>What HealthSend can't do: it puts nothing into Samsung Health, Google Health or Health Connect. It saves daily figures, not every single measurement, and makes no CSV or GPX files. It doesn't exist for Android. You need a Google account, and it isn't sold in the US, mainland China, Hong Kong, Macau, Taiwan, Russia or Turkey. So do the full export as well.</p>
+</section>
+
+<section>
+<h2>Questions and answers</h2>
+<h3>Can I still use my Apple Watch with an Android phone?</h3>
+<p>Apple says you need to <a href="https://support.apple.com/en-gb/guide/watch/apdde4d6f98e/watchos">pair it with an iPhone</a> to use it. Plan for another watch.</p>
+<h3>I have already erased the iPhone. Is everything lost?</h3>
+<p>Maybe not. If Health was saved to iCloud, or if you have a backup of the iPhone, the data may come back on another iPhone of yours. I can't promise that it works.</p>
+<h3>Should I use a website that converts the file?</h3>
+<p>Be careful. The export holds everything in the Health app, and some converters send it to their server. Use a tool that works on your own device.</p>
+<h3>What about my workouts and routes?</h3>
+<p>They are in the export. Routes are separate GPX files in the ZIP, and many sports apps can import GPX.</p>
+
+
+</section>
+
+<footer>
+<p>HealthSend is independent. It is not affiliated with or endorsed by Apple, Google, Samsung, OpenVitals or the other companies named here. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Apple Health is a trademark of Apple Inc. Android, Google Drive, Google Health and Google Play are trademarks of Google LLC. Samsung Health is a trademark of Samsung. Other names belong to their owners.</p>
+<p>Found a mistake? Write to <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>. <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a></p>
+</footer>
+</main>
+</body>
+</html>

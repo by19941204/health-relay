@@ -37,3 +37,20 @@ h1 + .soft { margin-top: 12px; }
 @media (max-width: 560px) { .shots { overflow-x: auto; margin: 20px -16px; padding: 0 16px; } .shots img { flex: 0 0 62%; width: 62%; } }
 
 :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+
+.file { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.file:focus-visible + .get { outline: 3px solid var(--link); outline-offset: 2px; }
+label.get { cursor: pointer; }
+.second, td button { font: inherit; font-size: 15px; color: var(--link); background: var(--bg); border: 0; border-radius: 10px; padding: 8px 14px; cursor: pointer; }
+td button { white-space: nowrap; }
+.second { font-size: 16px; padding: 12px 18px; margin-left: 8px; }
+.bad { color: #cf2338; }
+@media (prefers-color-scheme: dark) { .bad { color: #ff7b87; } }
+.over { outline: 3px dashed var(--link); outline-offset: -3px; }
+progress { width: 100%; accent-color: #cf2338; }
+.options { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 12px; font-size: 16px; }
+.options input[type=date] { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
+#rows td { vertical-align: middle; }
+#rows span { display: inline-block; min-width: 6.2em; }
+#rows td:nth-child(2), #rows td:nth-child(3) { font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .second { margin: 8px 0 0; } }
