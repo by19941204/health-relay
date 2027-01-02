@@ -2,7 +2,7 @@
 
 HealthSend reads the health data you choose from the Apple Health app and saves it as a plain text report in your own Google Drive or Gmail. It keeps the report up to date by itself.
 
-- **Website:** https://by19941204.github.io/health-relay/ ([中文](https://by19941204.github.io/health-relay/zh/))
+- **Website:** https://by19941204.github.io/health-relay/ ([中文](https://by19941204.github.io/health-relay/zh/) · [日本語](https://by19941204.github.io/health-relay/ja/) · [Deutsch](https://by19941204.github.io/health-relay/de/) · [Français](https://by19941204.github.io/health-relay/fr/) · [Español](https://by19941204.github.io/health-relay/es/) · [Italiano](https://by19941204.github.io/health-relay/it/) · [Português](https://by19941204.github.io/health-relay/pt-br/) · [한국어](https://by19941204.github.io/health-relay/ko/) · [Nederlands](https://by19941204.github.io/health-relay/nl/) · [Polski](https://by19941204.github.io/health-relay/pl/))
 - **App Store:** [UK](https://apps.apple.com/gb/app/id6853099729) · [Canada](https://apps.apple.com/ca/app/id6853099729) · [Australia](https://apps.apple.com/au/app/id6853099729) · [Germany](https://apps.apple.com/de/app/id6853099729) · [France](https://apps.apple.com/fr/app/id6853099729) · [Japan](https://apps.apple.com/jp/app/id6853099729)
 
 ## What you get

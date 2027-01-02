@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在美国以外，怎么让 ChatGPT、Claude 或 Gemini 读取 Apple“健康”里的数据</title>
+<meta name="description" content="ChatGPT 和 Claude 的 Apple“健康”连接，官方写明只在美国提供。其他国家和地区可以免费手动导出一次，或者让日报在你自己的 Google 云端硬盘或 Gmail 里自动更新。">
+<link rel="canonical" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-zh.html">
+<link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-zh.html">
+<link rel="alternate" hreflang="ja" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-ja.html">
+<link rel="alternate" hreflang="de" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-de.html">
+<link rel="alternate" hreflang="fr" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-fr.html">
+<link rel="alternate" hreflang="es" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-es.html">
+<link rel="alternate" hreflang="it" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-it.html">
+<link rel="alternate" hreflang="pt-BR" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-pt-br.html">
+<link rel="alternate" hreflang="ko" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-ko.html">
+<link rel="alternate" hreflang="nl" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-nl.html">
+<link rel="alternate" hreflang="pl" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HealthSend">
+<meta property="og:title" content="在美国以外，怎么让 ChatGPT、Claude 或 Gemini 读取 Apple“健康”里的数据">
+<meta property="og:description" content="ChatGPT 和 Claude 的 Apple“健康”连接，官方写明只在美国提供。其他国家和地区可以免费手动导出一次，或者让日报在你自己的 Google 云端硬盘或 Gmail 里自动更新。">
+<meta property="og:url" content="https://by19941204.github.io/health-relay/read-apple-health-with-ai-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6853099729">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"在美国以外，怎么让 ChatGPT、Claude 或 Gemini 读取 Apple“健康”里的数据","description":"ChatGPT 和 Claude 的 Apple“健康”连接，官方写明只在美国提供。其他国家和地区可以免费手动导出一次，或者让日报在你自己的 Google 云端硬盘或 Gmail 里自动更新。","inLanguage":"zh-Hans","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/read-apple-health-with-ai-zh.html"}</script>
+</head>
+<body>
+<main>
+<nav><a href="zh/">HealthSend</a><a href="read-apple-health-with-ai.html" lang="en" hreflang="en">English</a><a href="read-apple-health-with-ai-ja.html" lang="ja" hreflang="ja">日本語</a><a href="read-apple-health-with-ai-de.html" lang="de" hreflang="de">Deutsch</a><a href="read-apple-health-with-ai-fr.html" lang="fr" hreflang="fr">Français</a><a href="read-apple-health-with-ai-es.html" lang="es" hreflang="es">Español</a><a href="read-apple-health-with-ai-it.html" lang="it" hreflang="it">Italiano</a><a href="read-apple-health-with-ai-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="read-apple-health-with-ai-ko.html" lang="ko" hreflang="ko">한국어</a><a href="read-apple-health-with-ai-nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="read-apple-health-with-ai-pl.html" lang="pl" hreflang="pl">Polski</a></nav>
+<h1>在美国以外，怎么让 ChatGPT、Claude 或 Gemini 读取 Apple“健康”里的数据</h1>
+<p class="soft">最后核对：2027 年 1 月 2 日。作者：Tomihiro Fushino。本页提到的 HealthSend 是我自己做的 App。</p>
+
+<section>
+<h2>先说结论</h2>
+<p>ChatGPT 和 Claude 可以直接连接 Apple“健康”，但官方写明只在美国提供。在其他国家和地区，你可以改为给助手一个文件：</p>
+<ul>
+<li><strong>只做一次，免费：</strong>在“健康”App 里导出数据，再自己把文件上传给助手。</li>
+<li><strong>经常要用：</strong>用一款 App，让日报在你自己的 Google 云端硬盘™ 或邮箱里保持最新，再让助手去读。</li>
+</ul>
+</section>
+
+<section>
+<h2>各个助手目前的情况</h2>
+<div class="wide"><table>
+<tr><th>助手</th><th>自带的 Apple“健康”连接</th><th>来源</th></tr>
+<tr><td>ChatGPT</td><td>仅限美国</td><td><a href="https://help.openai.com/zh-hans-cn/articles/20001036-health-in-chatgpt">OpenAI</a></td></tr>
+<tr><td>Claude</td><td>仅限美国，测试版，需要付费方案</td><td><a href="https://support.claude.com/zh-CN/articles/11869619">Anthropic</a></td></tr>
+<tr><td>Perplexity</td><td>仅限美国，需要 Pro 或 Max</td><td><a href="https://perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health">Perplexity</a>（英文）</td></tr>
+<tr><td>Gemini</td><td>官方写着“coming soon”（即将推出），没有日期，也没有国家名单</td><td><a href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/">Google</a>（英文）</td></tr>
+<tr><td>Grok Bot</td><td>2026 年 12 月加入，需要付费方案。美国以外的一些 App Store 里也有这款 App。是不是在每个国家都能连接，我没有测试过。</td><td><a href="https://apps.apple.com/jp/app/grok-bot/id6794501026">App Store</a>、<a href="https://www.ithinkdiff.com/grok-bot-apple-health-iphone/">iThinkDifferent</a>（英文）</td></tr>
+</table></div>
+<p>如果你所在的地方能直接连接，就用它，比任何文件都简单。这些情况经常变，决定之前请先看一下来源。</p>
+</section>
+
+<section>
+<h2>方法一：手动导出一次，免费</h2>
+<ol>
+<li>打开“健康”App，轻点“摘要”，再轻点你的头像或姓名首字母。如果没看到“摘要”，先轻点“浏览”。</li>
+<li>轻点“导出所有健康数据”，把文件存下来。</li>
+<li>把文件上传给助手，或者先截取你需要的部分再上传。</li>
+</ol>
+<p>这样导出的数据是完整的，也不用装别的 App。缺点是每次都要自己动手，不能选日期范围，而且文件是 XML 格式，戴了几年手表之后可能会非常大。Apple 在<a href="https://support.apple.com/zh-sg/guide/iphone/iph5ede58c3d/ios">《iPhone 使用手册》</a>里写了具体步骤。</p>
+</section>
+
+<section>
+<h2>方法二：会自己更新的日报</h2>
+<p><a href="zh/">HealthSend</a> 读取你允许的健康数据，把纯文本日报存到你自己的 Google 云端硬盘，或者大约每天一次，从你自己的 Gmail 发给你。在 Google 云端硬盘里，日报是一个文件；如果你选择文件夹，就是一份概览，加上每个月一个文件。App 不会把任何内容发给 AI 服务。谁来读日报，由你决定。</p>
+<ol>
+<li>安装 App，选择它可以读取哪些数据。</li>
+<li>选择接收日报的方式：按月保存的文件夹、一个文件，或者每日邮件。然后连接 Google 云端硬盘或 Gmail。你需要一个 Google 账号。用 Gmail 的话，还需要开启两步验证，并创建一个应用专用密码。</li>
+<li>让助手读取名为“健康日报.txt”的文件（App 是英文时，文件名是“Health report.txt”）。在文件夹里，这个文件就是概览。</li>
+</ol>
+<p>选择一个文件或每日邮件时，日报先用文字写最近 7 天，再用 JSON 列出最近 30 天的数据和 12 个月的每月数据。</p>
+<p>在文件夹里，概览有最近几天的数据、与前两年相同日期的比较，以及每年和每月的数据。像“健康日报 2026-12.txt”这样的文件，会列出那个月的每一天。文件夹最多往回 10 年，看 App 在“健康”里能读到多早的数据。这些月份会在连接之后马上开始添加，而且只在 App 打开时添加。</p>
+<p>打开 App 时，日报会更新；解锁 iPhone 后有新数据时，也会在后台更新。具体时间由 iOS 决定。</p>
+</section>
+
+<section>
+<h2>各个助手怎么读这个文件</h2>
+<p>如果你用的是文件夹，请从概览开始。它会解释这些数字，也会说明每个月的文件叫什么名字。助手不一定能自己找到每个月的文件。这时，把那个月的链接给它，或者直接附上那个文件。</p>
+<h3>Claude</h3>
+<p>在 Claude 的设置里连接 Google 云端硬盘。Anthropic 在所有方案里都提供这个连接。然后让 Claude 读取文件。请把文件名和 Google 云端硬盘里的链接都给它，因为别人也可能分享给你一个同名的文件。文件选择器在这里帮不上忙，它只显示 Google 文档、表格和幻灯片。2026 年 12 月 28 日，我在日本用 HealthSend 生成的单个日报文件测试过这个连接，Claude 能读取。在其他国家我没有测试过。</p>
+<h3>ChatGPT</h3>
+<p>从 Google 云端硬盘下载日报，再附到对话里。OpenAI 列出的可上传文件类型里有 TXT。至于 Google 云端硬盘连接，OpenAI 只提到文档、表格和幻灯片，所以我不能保证它能找到文本文件。</p>
+<h3>Gemini</h3>
+<p>把日报附到对话里。Google 说，Gemini 的云端硬盘连接可以读取文档、表格、演示文稿和 PDF，但没有说明文本文件算不算，所以直接附上文件更稳妥。</p>
+<h3>可以先试试这样问</h3>
+<pre>请读取我的文件“健康日报.txt”。把最近 7 天和最近 30 天比较一下。我的步数、睡眠和静息心率有什么变化？告诉我哪些天没有数据。不要做诊断。</pre>
+</section>
+
+<section>
+<h2>哪款 App 适合你</h2>
+<p>HealthSend 是我做的，看这张表时请记住这一点。其他 App 能做到一些我的 App 做不到的事。它们的价格来自 2027 年 1 月 2 日的日本 App Store，在你所在的国家或地区可能不一样。</p>
+<div class="wide"><table>
+<tr><th>App</th><th>适合什么</th><th>自动导出的费用</th></tr>
+<tr><td>HealthSend</td><td>在 Google 云端硬盘或 Gmail 里放一份简单的日报，或者在 Google 云端硬盘里放一个文件夹，每个月一个文件。有 31 种语言。需要 iOS 18 或更高版本。没有 CSV，不能选时间，不在美国销售。</td><td>免费 30 天，之后一次性付 0.99 美元或当地价格</td></tr>
+<tr><td><a href="https://apps.apple.com/jp/app/id1115567069">Health Auto Export</a></td><td>格式和目的地很多：CSV、JSON、GPX、Dropbox、Home Assistant 等</td><td>每月 300 日元，每年 1,100 日元，或一次性 4,000 日元</td></tr>
+<tr><td><a href="https://apps.apple.com/jp/app/id6784185201">MetricBridge</a></td><td>保持最新的 Google 文档和 Google 表格，还有一个 MCP 服务器</td><td>7 天之后一次性 4,000 日元</td></tr>
+<tr><td><a href="https://apps.apple.com/jp/app/id6774078775">Health Share App</a></td><td>免费同步到 Google 云端硬盘。只有英文，需要 iOS 26.5 或更高版本。</td><td>免费</td></tr>
+</table></div>
+<p>如果你需要 CSV 或 GPX 文件、固定的时间、每一条测量记录，或者更久以前的数据，请选别的 App。HealthSend 用文件夹最多往回 10 年，用一个文件或 Gmail 是 12 个月。</p>
+</section>
+
+<section>
+<h2>你的数据会去哪里</h2>
+<ol>
+<li><strong>在你的 iPhone 上。</strong>HealthSend 可以读取什么，由你选择。它只读取，不会往“健康”里写任何东西。</li>
+<li><strong>从你的 iPhone 到你的 Google 账号。</strong>日报直接送到那里。我没有服务器，也永远不会收到你的健康数据。App 里没有广告，也没有分析工具。</li>
+<li><strong>在你的 Google 账号里。</strong>Google 按照它自己的隐私权政策保存文件或邮件。在 Google 云端硬盘里，HealthSend 只能访问它自己创建的文件和文件夹。Gmail 不一样：应用专用密码可以访问整个邮箱。HealthSend 只用它把日报发给你。如果你觉得这个权限太大，请选 Google 云端硬盘。</li>
+<li><strong>让助手读取日报的时候。</strong>助手背后的公司会收到日报的内容，并按它自己的条款处理。分享健康数据之前，请先看看它关于聊天记录和模型训练的设置。</li>
+</ol>
+<p>你允许的项目只要有数据，都会写进日报，其中可能包括睡眠、经期或心情。用文件夹的话，数据最多可以往回 10 年；如果你分享这个文件夹，就等于分享里面的全部内容。以后关闭的项目，仍会留在已经保存的月份里。请只允许那些可以让 Google 和你的助手看到的数据。</p>
+<p>你随时可以停止：在 HealthSend 的设置里断开连接，App 就不再发送日报。已经在你 Google 账号里的日报和每个月的文件会一直保留，直到你删除。Gmail 的应用专用密码也会一直有效，直到你在 Google 那边删除它。详细说明见<a href="privacy.html#zh">隐私政策</a>。</p>
+</section>
+
+<section>
+<h2>常见问题</h2>
+<h3>为什么 ChatGPT 连不上 Apple“健康”？</h3>
+<p>常见的原因之一是你所在的国家或地区。OpenAI 写明，ChatGPT 的健康功能只提供给美国的用户，所以在你那里，可能看不到这个连接，或者无法使用。</p>
+<h3>助手能每天早上自己读我的日报吗？</h3>
+<p>只有当助手有定时任务，而且定时任务能使用 Google 云端硬盘或 Gmail 时才可以。HealthSend 只负责让日报保持最新。</p>
+<h3>需要订阅吗？</h3>
+<p>HealthSend 不需要。保存和发送日报免费 30 天，之后一次性付 0.99 美元或当地价格。你用的助手可能有自己的付费方案。</p>
+<h3>在哪里可以下载 HealthSend？</h3>
+<p>在 168 个国家和地区的 App Store 都可以，例如<a href="https://apps.apple.com/jp/app/id6853099729">日本</a>、<a href="https://apps.apple.com/sg/app/id6853099729">新加坡</a>、<a href="https://apps.apple.com/my/app/id6853099729">马来西亚</a>、<a href="https://apps.apple.com/ca/app/id6853099729">加拿大</a>、<a href="https://apps.apple.com/au/app/id6853099729">澳大利亚</a>和<a href="https://apps.apple.com/gb/app/id6853099729">英国</a>。不在美国、中国大陆、香港、澳门、台湾、俄罗斯和土耳其销售。</p>
+<h3>这算医疗建议吗？</h3>
+<p>不算。HealthSend 只保存和显示你自己的记录，不做任何诊断，助手也可能出错。做医疗决定之前，请先咨询医生。</p>
+</section>
+
+<footer>
+<p>HealthSend 是独立的 App，与 Apple、Google、OpenAI、Anthropic 以及本页提到的其他公司没有关联，也未获得它们的认可。Apple Health 和 iPhone 是 Apple Inc. 在美国以及其他国家和地区注册的商标。Google 云端硬盘（Google Drive）、Gmail 和 Gemini 是 Google LLC 的商标。ChatGPT 是 OpenAI 的商标。Claude 是 Anthropic 的商标。其他名称归各自的所有者所有。</p>
+<p>发现错误？请写信到 <a href="mailto:by19941204@gmail.com">by19941204@gmail.com</a>。<a href="privacy.html#zh">隐私政策</a> · <a href="support.html#zh">支持</a> · <a href="terms.html#zh">使用条款</a></p>
+</footer>
+</main>
+</body>
+</html>
