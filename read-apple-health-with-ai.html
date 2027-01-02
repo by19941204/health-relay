@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to let ChatGPT, Claude or Gemini read your data from the Apple Health app outside the US</title>
-<meta name="description" content="The Apple Health connections of ChatGPT and Claude are listed as US only. Here is what works in other countries: a free manual export, or a file that updates itself in your own Google Drive or Gmail.">
+<meta name="description" content="The Apple Health connections of ChatGPT and Claude are listed as US only. Three ways for other countries: a free export by hand, a report that updates itself in your own Google Drive or Gmail, or an app with a direct link.">
 <link rel="canonical" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai.html">
 <link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/read-apple-health-with-ai-zh.html">
@@ -21,7 +21,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HealthSend">
 <meta property="og:title" content="How to let ChatGPT, Claude or Gemini read your data from the Apple Health app outside the US">
-<meta property="og:description" content="The Apple Health connections of ChatGPT and Claude are listed as US only. Here is what works in other countries: a free manual export, or a file that updates itself in your own Google Drive or Gmail.">
+<meta property="og:description" content="The Apple Health connections of ChatGPT and Claude are listed as US only. Three ways for other countries: a free export by hand, a report that updates itself in your own Google Drive or Gmail, or an app with a direct link.">
 <meta property="og:url" content="https://by19941204.github.io/health-relay/read-apple-health-with-ai.html">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
@@ -31,7 +31,7 @@
 <meta name="apple-itunes-app" content="app-id=6853099729">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to let ChatGPT, Claude or Gemini read your data from the Apple Health app outside the US","description":"The Apple Health connections of ChatGPT and Claude are listed as US only. Here is what works in other countries: a free manual export, or a file that updates itself in your own Google Drive or Gmail.","inLanguage":"en","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/read-apple-health-with-ai.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to let ChatGPT, Claude or Gemini read your data from the Apple Health app outside the US","description":"The Apple Health connections of ChatGPT and Claude are listed as US only. Three ways for other countries: a free export by hand, a report that updates itself in your own Google Drive or Gmail, or an app with a direct link.","inLanguage":"en","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"image":"https://by19941204.github.io/health-relay/share.png","mainEntityOfPage":"https://by19941204.github.io/health-relay/read-apple-health-with-ai.html"}</script>
 </head>
 <body>
 <main>
@@ -41,10 +41,11 @@
 
 <section>
 <h2>Short answer</h2>
-<p>ChatGPT and Claude can connect to Apple Health directly, but their makers list this for the US only. Elsewhere, for example in the UK, Ireland, Canada, Australia and the rest of Europe, you can give the assistant a file instead:</p>
+<p>ChatGPT and Claude can connect to Apple Health themselves, but their makers list this for the US only. Elsewhere, for example in the UK, the rest of Europe, Canada and Australia, you have three ways:</p>
 <ul>
-<li><strong>Once, for free:</strong> export your data in the Health app and upload the file yourself.</li>
-<li><strong>Again and again:</strong> use an app that keeps a report up to date in your own Google Drive™ or mailbox, then ask the assistant to read it.</li>
+<li><strong>By hand, for free:</strong> export your data in the Health app and upload the file yourself.</li>
+<li><strong>A report that updates itself:</strong> an app keeps it in your own Google Drive™ or Gmail, where your assistant can read it if you allow it.</li>
+<li><strong>A direct link:</strong> an app connects the assistant to your health data. This is more convenient than a file. The two apps below cost more, and your data goes to the app maker's server.</li>
 </ul>
 </section>
 
@@ -53,22 +54,24 @@
 <div class="wide"><table>
 <tr><th>Assistant</th><th>Its own Apple Health connection</th><th>Source</th></tr>
 <tr><td>ChatGPT</td><td>US only</td><td><a href="https://help.openai.com/en/articles/20001036-health-in-chatgpt">OpenAI</a></td></tr>
-<tr><td>Claude</td><td>US only, beta, paid plans</td><td><a href="https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps">Anthropic</a></td></tr>
+<tr><td>Claude</td><td>US only, beta, Pro, Max and Ultra</td><td><a href="https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps">Anthropic</a></td></tr>
 <tr><td>Perplexity</td><td>US only, Pro and Max</td><td><a href="https://perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health">Perplexity</a></td></tr>
+<tr><td>Microsoft Copilot</td><td>US only, preview, for Microsoft 365 subscribers. Microsoft says that connecting wearables may not be available yet.</td><td><a href="https://support.microsoft.com/en-us/microsoft-copilot/copilot-health">Microsoft</a></td></tr>
 <tr><td>Gemini</td><td>Announced as "coming soon", with no date or list of countries</td><td><a href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/">Google</a></td></tr>
-<tr><td>Grok Bot</td><td>Added in December 2026 for paid plans. The app is in several stores outside the US. I haven't tested whether the connection works in every country.</td><td><a href="https://apps.apple.com/gb/app/grok-bot/id6794501026">App Store</a>, <a href="https://www.ithinkdiff.com/grok-bot-apple-health-iphone/">iThinkDifferent</a></td></tr>
+<tr><td>Grok Bot</td><td>Added in December 2026. iThinkDifferent says you need a paid plan. The store pages in the UK, Japan and Germany describe the connection too. I found no list of countries from its maker, and I haven't tested it.</td><td><a href="https://apps.apple.com/gb/app/grok-bot/id6794501026">App Store</a>, <a href="https://www.ithinkdiff.com/grok-bot-apple-health-iphone/">iThinkDifferent</a></td></tr>
+<tr><td>Muse from Meta</td><td>Meta's help page names Apple Health as a connector. The app is in the App Store in the UK, Japan, Germany and many other countries. I found no list of countries for this connection, and I haven't tested it.</td><td><a href="https://www.meta.com/en-gb/help/artificial-intelligence/1687253048996149/">Meta</a>, <a href="https://apps.apple.com/gb/app/muse-from-meta/id6760173601">App Store</a></td></tr>
 </table></div>
-<p>If the connection is available where you live, use it. It is simpler than any file. This list changes often, so check the source before you decide.</p>
+<p>If the connection is available where you live, use it. It is simpler than a file. This list changes often, so check the source before you decide.</p>
 </section>
 
 <section>
-<h2>Way 1: export once, for free</h2>
+<h2>Way 1: export by hand, for free</h2>
 <ol>
 <li>Open the Health app and tap Summary, then your picture or initials. If you don't see Summary, tap Browse first.</li>
 <li>Tap Export All Health Data and save the file.</li>
 <li>Upload it to the assistant, or first cut out the part you need.</li>
 </ol>
-<p>This is complete and needs no extra app. The catch: you do it by hand each time, you can't pick a date range, and the file is XML that can grow very large after a few years with a watch. Apple describes the steps in the <a href="https://support.apple.com/en-gb/guide/iphone/iph5ede58c3d/ios">iPhone User Guide</a>.</p>
+<p>This gives you all your data and needs no extra app. The catch: you do it by hand each time, and you can't pick a date range. The file is in XML format. After a few years with a watch it can be too large for an assistant. Apple describes the steps in the <a href="https://support.apple.com/en-gb/guide/iphone/iph5ede58c3d/ios">iPhone User Guide</a>.</p>
 </section>
 
 <section>
@@ -80,19 +83,40 @@
 <li>Ask your assistant to read the file called "Health report.txt". In the folder, this is the overview.</li>
 </ol>
 <p>The single file and the email have the last 7 days in plain words, then the last 30 days and monthly figures for 12 months as JSON.</p>
-<p>In the folder, the overview has recent days, comparisons with the same dates in the two years before, and figures for years and months. A file such as "Health report 2026-12.txt" lists every day of that month. The folder goes back up to 10 years, as far as the app can read data in Health. The months are added right after you connect, and only while the app is open.</p>
-<p>The report updates when you open the app, and in the background after you unlock your iPhone and there is new data. iOS decides the exact time.</p>
+<p>In the folder, the overview has recent days, comparisons with the same dates in the two years before, and figures for years and months. A file such as "Health report 2026-12.txt" lists every day of that month. The folder goes back up to 10 years, as far as the app can read data in Health. Earlier months are added right after you connect, and only while the app is open.</p>
+<p>The report updates when you open the app, and in the background after you unlock your iPhone, if there is new data. iOS decides the exact time.</p>
 </section>
 
 <section>
-<h2>How each assistant can read the file</h2>
-<p>If you keep the folder, start with the overview. It explains the numbers and says how the month files are named. An assistant may not find the month files by itself. Then give it the link to the month it needs, or attach that file.</p>
+<h2>Way 3: an app with a direct link</h2>
+<p>These apps connect an assistant to your health data without a file. I haven't tested them. The facts are from their own pages and the UK App Store on 2 January 2027.</p>
+<ul>
+<li><strong><a href="https://apps.apple.com/gb/app/id6800819435">Marrow</a></strong> links Claude and ChatGPT with its paid plan: £4.99 a month, £34.99 a year or £47.99 once. For ChatGPT in the UK and the EU, its website says to check first whether you can add it. For this link, a copy of your data is kept on its server in the US. You can delete the copy in the app. Without paying, Marrow can also export to your own Google Drive or Google Sheets on a schedule, with one connection.</li>
+<li><strong><a href="https://apps.apple.com/gb/app/id6786936154">Somvia</a></strong> is about training, recovery and sleep. The link to Claude, ChatGPT and others needs its paid plan: £4.99 a month, £29.99 a year or £149 once. The data you choose goes to its own server.</li>
+</ul>
+<p>Choose a direct link if convenience matters most. Choose a file or an email if you don't want a copy on the app maker's server.</p>
+</section>
+
+<section>
+<h2>How each assistant can read the report</h2>
+<p>Your assistant can read the report in your Google Drive, in the daily email in your Gmail, or as a file you attach. The email has the whole report in its text, with no attachment. What works depends on the assistant, your plan and your country.</p>
+<div class="wide"><table>
+<tr><th>Assistant</th><th>File in Google Drive</th><th>Email in Gmail</th><th>Attach the file</th></tr>
+<tr><td>Claude</td><td>Yes, in my test with one file. Every plan.</td><td>Connection on every plan. Not tested.</td><td>Yes</td></tr>
+<tr><td>ChatGPT</td><td>OpenAI names only Docs, Sheets and Slides. Not tested.</td><td>Connection on Plus and higher. I found no clear statement about the UK, the EEA and Switzerland. Not tested.</td><td>Yes, every plan</td></tr>
+<tr><td>Gemini</td><td>Try Add files, then Add from Drive. Google doesn't name text files. Not tested.</td><td>Google says it can find and summarise emails, if Google Workspace is connected. Not tested.</td><td>Google says most file types work</td></tr>
+<tr><td>Grok</td><td>Its maker names Docs, Sheets, Slides and "other file types". Not tested.</td><td>Its maker says it reads the full text of an email. Not tested.</td><td>Not checked</td></tr>
+<tr><td>Perplexity</td><td>Its help page names text files. Pro and Max. An older help page says you have to add a changed file again. Not tested.</td><td>Connection exists. Not tested.</td><td>Not checked</td></tr>
+</table></div>
+<p>If you keep the folder, start with the overview. It explains the numbers and says how the month files are named. An assistant may not find the month files by itself. In that case, give it the link to the month it needs, or attach that file.</p>
 <h3>Claude</h3>
-<p>Connect Google Drive in Claude's settings. Anthropic offers this connection on every plan. Then ask Claude to read the file. Give it both the name and the link from Google Drive, because someone else could share a file with the same name. The file picker doesn't help here: it shows only Google Docs, Sheets and Slides. I tested the connection with a single report file from HealthSend on 28 December 2026 in Japan, and Claude could read it. I haven't tested it in other countries.</p>
+<p>Connect Google Drive in Claude's settings. Anthropic offers this on every plan. Then ask Claude to read the file. Give it both the name and the link from Google Drive, because someone else could share a file with the same name. The file picker doesn't help here: it shows only Google Docs, Sheets and Slides. Anthropic's list of readable files doesn't name text files, but it worked in my test with a single report file from HealthSend on 28 December 2026 in Japan. I haven't tested the folder or other countries.</p>
 <h3>ChatGPT</h3>
-<p>Download the report from Google Drive and attach it to your chat. OpenAI lists TXT among the file types you can upload. For its Google Drive connection, OpenAI names only Docs, Sheets and Slides, so I can't promise that it finds a text file.</p>
+<p>Attaching works on every plan: download the report from Google Drive and add it to your chat. OpenAI lists TXT among the files you can upload. On Plus or higher you may also be able to add it from Google Drive inside ChatGPT on the web, but OpenAI doesn't say that text files work there.</p>
 <h3>Gemini</h3>
-<p>Attach the report to your chat. Google says Gemini's Drive connection reads documents, spreadsheets, presentations and PDFs. It doesn't say whether text files count, so attaching is the safer way.</p>
+<p>In your chat, choose Add files, then Add from Drive, and pick the report. Gemini has to be connected to Google Workspace for this. I haven't tested it. If Gemini doesn't accept the report, download the file and attach it. When you ask Gemini to search your Drive, Google says it reads only documents, spreadsheets, presentations and PDFs.</p>
+<h3>Every morning by itself</h3>
+<p>Some assistants can do a task on a schedule. Claude has this on paid plans. Anthropic names daily briefings from Gmail and weekly reports from Google Drive as examples. ChatGPT has scheduled tasks too, and on Plus or higher a task can start when a new email arrives in Gmail. Google is still rolling this out in Gemini. Anthropic advises against scheduling tasks that read sensitive files, so decide for yourself whether your health data is one.</p>
 <h3>A first question to try</h3>
 <pre>Read my file "Health report.txt". Compare the last 7 days with the last 30 days. What changed in my steps, sleep and resting heart rate? Tell me which days have no data. Don't make a diagnosis.</pre>
 </section>
@@ -103,11 +127,12 @@
 <div class="wide"><table>
 <tr><th>App</th><th>Good for</th><th>Automatic export costs</th></tr>
 <tr><td>HealthSend</td><td>One simple report in Google Drive or Gmail, or a Google Drive folder with one file for every month, in 31 languages. iOS 18 or later. No CSV, no choice of time, not sold in the US.</td><td>Free for 30 days, then US$0.99 or your local price, once</td></tr>
-<tr><td><a href="https://apps.apple.com/gb/app/id1115567069">Health Auto Export</a></td><td>Many formats and destinations: CSV, JSON, GPX, Dropbox, Home Assistant and more</td><td>£1.99 a month, £6.99 a year or £24.99 once</td></tr>
-<tr><td><a href="https://apps.apple.com/gb/app/id6784185201">MetricBridge</a></td><td>A Google Doc and a Google Sheet that stay up to date, and an MCP server</td><td>£24.99 once after 7 days</td></tr>
+<tr><td><a href="https://apps.apple.com/gb/app/id6800819435">Marrow</a></td><td>Scheduled export to your own Google Drive or Google Sheets, and a direct link to Claude and ChatGPT. Also a food and training log.</td><td>Free with one connection. The direct link: £4.99 a month, £34.99 a year or £47.99 once</td></tr>
+<tr><td><a href="https://apps.apple.com/gb/app/id1115567069">Health Auto Export</a></td><td>Many formats and destinations: CSV, JSON, GPX, Dropbox, Home Assistant and more</td><td>£1.99 a month, £6.99 a year or £24.99 once, after 7 free days</td></tr>
+<tr><td><a href="https://apps.apple.com/gb/app/id6784185201">MetricBridge</a></td><td>A Google Doc and, if you want, a Google Sheet that stay up to date, and an MCP server for your computer</td><td>£24.99 once, after 7 free days</td></tr>
 <tr><td><a href="https://apps.apple.com/gb/app/id6774078775">Health Share App</a></td><td>Free sync to Google Drive. English only, needs iOS 26.5 or later.</td><td>Free</td></tr>
 </table></div>
-<p>Choose another app if you need CSV or GPX files, a fixed schedule, every single measurement, or a longer history. HealthSend goes back up to 10 years with the folder, and 12 months with one file or Gmail.</p>
+<p>Choose another app if you need CSV or GPX files, want to choose how often it tries to update, or need every single measurement. HealthSend goes back up to 10 years with the folder, and 12 months with one file or Gmail.</p>
 </section>
 
 <section>
@@ -125,9 +150,9 @@
 <section>
 <h2>Questions and answers</h2>
 <h3>Why won't Apple Health connect in ChatGPT?</h3>
-<p>One common reason is the country. OpenAI lists Health in ChatGPT for people in the US only, so the connection may be missing or not available in your country.</p>
+<p>One common reason is the country. OpenAI lists Health in ChatGPT for people in the US only, so you may not see the connection in other countries.</p>
 <h3>Can the assistant read my report every morning by itself?</h3>
-<p>Only if the assistant has scheduled tasks that can use Google Drive or Gmail. HealthSend only keeps the report up to date.</p>
+<p>Yes, if it has scheduled tasks that can read Google Drive or Gmail. See "Every morning by itself" above. HealthSend only keeps the report up to date.</p>
 <h3>Do I need a subscription?</h3>
 <p>Not for HealthSend. Saving and sending reports is free for 30 days, then one payment of US$0.99 or the price in your country. Your assistant may have its own paid plans.</p>
 <h3>Where can I get HealthSend?</h3>

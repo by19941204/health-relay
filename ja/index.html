@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>iPhoneのヘルスケアデータをGoogle ドライブに保存｜HealthSend</title>
-<meta name="description" content="「ヘルスケア」から選んだデータをテキストのレポートにまとめ、自分のGoogle ドライブやGmailに自動で書き出すiPhoneアプリです。30日間無料、その後は1回だけの支払い。">
+<title>iPhoneのヘルスケアデータをAIに読んでもらう｜HealthSend</title>
+<meta name="description" content="いつものAIアシスタントは、そのままではiPhoneの健康データを見られません。HealthSendは「ヘルスケア」アプリのデータをレポートにして、自分のGoogle ドライブまたはGmailに保存します。許可すれば、AIがそこで読めます。あとは聞くだけ。30日間無料、その後は買い切りです。">
 <link rel="canonical" href="https://by19941204.github.io/health-relay/ja/">
 <link rel="alternate" hreflang="en" href="https://by19941204.github.io/health-relay/">
 <link rel="alternate" hreflang="zh-Hans" href="https://by19941204.github.io/health-relay/zh/">
@@ -20,8 +20,8 @@
 <link rel="alternate" hreflang="x-default" href="https://by19941204.github.io/health-relay/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HealthSend">
-<meta property="og:title" content="iPhoneのヘルスケアデータをGoogle ドライブに保存｜HealthSend">
-<meta property="og:description" content="「ヘルスケア」から選んだデータをテキストのレポートにまとめ、自分のGoogle ドライブやGmailに自動で書き出すiPhoneアプリです。30日間無料、その後は1回だけの支払い。">
+<meta property="og:title" content="iPhoneのヘルスケアデータをAIに読んでもらう｜HealthSend">
+<meta property="og:description" content="いつものAIアシスタントは、そのままではiPhoneの健康データを見られません。HealthSendは「ヘルスケア」アプリのデータをレポートにして、自分のGoogle ドライブまたはGmailに保存します。許可すれば、AIがそこで読めます。あとは聞くだけ。30日間無料、その後は買い切りです。">
 <meta property="og:url" content="https://by19941204.github.io/health-relay/ja/">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://by19941204.github.io/health-relay/share.png">
@@ -31,43 +31,53 @@
 <meta name="apple-itunes-app" content="app-id=6853099729">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"HealthSend","url":"https://by19941204.github.io/health-relay/ja/","description":"「ヘルスケア」から選んだデータをテキストのレポートにまとめ、自分のGoogle ドライブやGmailに自動で書き出すiPhoneアプリです。30日間無料、その後は1回だけの支払い。","inLanguage":"ja","operatingSystem":"iOS 18.0 or later","applicationCategory":"HealthApplication","installUrl":"https://apps.apple.com/jp/app/id6853099729","image":"https://by19941204.github.io/health-relay/icon.png","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"countriesNotSupported":"US CN HK MO TW RU TR","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"レポートの保存と送信は30日間無料です。その後の支払いは150円の1回だけです。サブスクリプションはありません。"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"HealthSend","url":"https://by19941204.github.io/health-relay/ja/","description":"いつものAIアシスタントは、そのままではiPhoneの健康データを見られません。HealthSendは「ヘルスケア」アプリのデータをレポートにして、自分のGoogle ドライブまたはGmailに保存します。許可すれば、AIがそこで読めます。あとは聞くだけ。30日間無料、その後は買い切りです。","inLanguage":"ja","operatingSystem":"iOS 18.0 or later","applicationCategory":"HealthApplication","installUrl":"https://apps.apple.com/jp/app/id6853099729","image":"https://by19941204.github.io/health-relay/icon.png","author":{"@type":"Person","name":"Tomihiro Fushino","url":"https://by19941204.github.io/health-relay/"},"countriesNotSupported":"US CN HK MO TW RU TR","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"レポートの保存と送信は30日間無料で、その後は150円の買い切りです。サブスクリプションはありません。"}}</script>
 </head>
 <body>
 <main>
-<header><img src="../icon.png" alt="" width="72" height="72"><h1>HealthSend</h1></header>
+<header><img src="../icon.png" alt="" width="72" height="72"><p class="name">HealthSend</p></header>
 <nav><a href="../privacy.html">プライバシーポリシー</a><a href="../support.html">サポート</a><a href="../terms.html">利用規約</a></nav>
 <p class="soft">プライバシーポリシー、サポート、利用規約は英語と中国語で書かれており、利用規約のページには日本語の「特定商取引法に基づく表記」もあります。</p>
-<p>HealthSendは、Appleの「ヘルスケア」アプリから自分で選んだデータを読み取り、テキスト形式のレポートにして、自分のGoogle ドライブ™またはGmailに届けるiPhoneアプリです。レポートは自分で読むことも、信頼できるアシスタントに読んでもらうこともできます。</p>
+<h1><span style="word-break:keep-all">健康データを、<wbr>いつものAIに<wbr>読んでもらおう</span></h1>
+<p>どれだけ眠ったか、歩いたか、運動したか。iPhoneには、その記録が残っています。でも、そのままでは、いつものAIアシスタントはその記録を見られません。HealthSendは、Appleの「ヘルスケア」アプリのデータをレポートにして、自分のGoogle ドライブ™またはGmailに保存します。許可すれば、AIがそこで読めます。あとは、聞くだけです。</p>
 <p><a class="get" href="https://apps.apple.com/jp/app/id6853099729">App StoreでHealthSendを入手</a></p>
-<p class="soft">iOS 18以降のiPhoneが必要です。30日間無料、その後は1回だけの支払いです。</p>
+<p class="soft">iOS 18以降のiPhoneが必要です。30日間無料、その後は買い切りです。</p>
 
 <div class="shots">
-<img src="../img/ja-1.webp" alt="HealthSendのホーム画面。ここ数日の歩数、距離、エネルギー、心拍数が並んでいる" width="440" height="956">
-<img src="../img/ja-2.webp" alt="レポートの受け取り方を選ぶ画面。すべての月のフォルダ、1つのファイル、毎日のメールがある" width="440" height="956" loading="lazy">
-<img src="../img/ja-3.webp" alt="架空の数値で作った、テキスト形式のレポートの例" width="440" height="956" loading="lazy">
+<img src="../img/ja-1.webp" alt="会話の例。「今月は先月より長く眠れてる？」という質問に、「はい、1時間ほど長いです」という回答。その下にHealthSendのホーム画面" width="440" height="956">
+<img src="../img/ja-2.webp" alt="睡眠、歩数、心拍数、ワークアウト、体重、月経周期。AIに見せる項目は自分で選べる" width="440" height="956" loading="lazy">
+<img src="../img/ja-3.webp" alt="会話の例。「1年前より歩いてる？」という質問への回答とグラフ。2025年12月は1日平均5,516歩、2026年12月は8,260歩" width="440" height="956" loading="lazy">
+<img src="../img/ja-4.webp" alt="会話の例。お医者さん向けに短くまとめた今月の記録。睡眠、安静時心拍数、歩数、エクササイズが並んでいる" width="440" height="956" loading="lazy">
 </div>
+<p class="soft">データは見本です。回答するのはHealthSendではなく、お使いのAIアシスタントです。AIは間違えることがあります。1年前と比べるには、Google ドライブのフォルダが必要です。</p>
 
 <section>
-<h2>基本情報</h2>
-<ul>
-<li><strong>App Store：</strong><a href="https://apps.apple.com/jp/app/id6853099729">日本</a></li>
-<li><strong>価格：</strong>レポートの保存と送信は30日間無料です。その後の支払いは150円の1回だけです。サブスクリプションはありません。</li>
-<li><strong>必要なもの：</strong>iOS 18以降のiPhoneと、Googleアカウント。アプリは31の言語に対応しています。</li>
-<li><strong>作るもの：</strong>1つのテキストファイル、またはメール。最初に直近7日間の内容をわかりやすい言葉で書き、そのあとに直近30日間のデータと12か月分の月ごとの数値をJSON形式で載せます。Google ドライブでは、代わりにフォルダも選べます。フォルダには概要ファイルと月ごとのテキストファイルが入り、最長10年前までさかのぼります。</li>
-<li><strong>できないこと：</strong>CSVやGPXのファイルの作成、Google スプレッドシートへの書き出し、決まった時刻の送信。</li>
-<li><strong>AI：</strong>アプリにAIは入っていません。AIサービスに何かを送ることもありません。</li>
-<li><strong>販売地域：</strong>168の国と地域で販売しています。米国、中国本土、香港、マカオ、台湾、ロシア、トルコでは販売していません。</li>
+<h2>こんなことを聞けます</h2>
+<ul class="asks">
+<li>今月は先月より長く眠れてる？</li>
+<li>1年前より歩いてる？</li>
+<li>今年、安静時心拍数は変わった？</li>
+<li>今月の記録を、お医者さん向けに短くまとめて。</li>
 </ul>
 </section>
 
 <section>
-<h2>HealthSendがすること</h2>
+<h2>使い方</h2>
+<ol>
+<li><strong>HealthSendが読み取る項目を選びます。</strong>読み取るのは、Appleの「ヘルスケア」アプリのデータです。HealthSendは読み取るだけで、「ヘルスケア」の内容を変えることはありません。</li>
+<li><strong>レポートの届け先を選びます。</strong>Google ドライブのフォルダ（月ごとに1つのファイル）、1つのファイル、自分のGmailから届く毎日のメールの中から選べます。</li>
+<li><strong>AIアシスタントに見せます。</strong>自分のGoogle ドライブやGmailを読めるアシスタントなら、レポートを開いてもらいます。読めない場合は、ファイルを添付するか、本文をチャットに貼り付けてください。何ができるかは、アシスタントの種類、そのサービスでのプラン、お住まいの国によって異なります。<a href="../read-apple-health-with-ai-ja.html" hreflang="ja">アシスタントごとの読ませ方を見る</a>。</li>
+</ol>
+<p>設定は最初の1回だけです。その後、レポートはアプリを開いたときに更新されます。iPhoneのロックを解除したあとに新しいデータがあれば、バックグラウンドでも更新されます。正確な時刻はiOSが決めます。アプリスイッチャーでHealthSendをスワイプして終了すると、もう一度開くまで更新が止まります。</p>
+</section>
+
+<section>
+<h2>AIが読める内容</h2>
 <ul>
-<li>歩数、心拍数、ワークアウトなど、許可されたデータをAppleの「ヘルスケア」アプリから読み取ります。「ヘルスケア」に書き込むことはありません。</li>
-<li>直近30日間のデータ、12か月分の月ごとの数値、年齢や身長などのプロフィールを、1つのレポートにまとめます。</li>
-<li>Google ドライブでは、代わりにフォルダに保存することもできます。フォルダには、概要ファイルと、データがある月ごとに1つのファイルが入ります。月ごとのファイルには、その月のすべての日が載ります。ファイルは、自分で削除するまで残ります。以前の月は、アプリを開いている間に追加されます。</li>
-<li>レポートは、アプリを開いたときに更新されます。iPhoneのロックを解除したあとに新しいデータがあれば、バックグラウンドでも更新されます。正確な時刻はiOSが決めます。</li>
+<li>睡眠、歩数、ワークアウト、心拍数、心拍変動、体重のほか、症状、月経周期、気分の記録など、許可したすべての項目。</li>
+<li>最初に直近7日間の内容。続いて、直近30日間のデータ、12か月分の月ごとの数値、年齢や身長などのプロフィール。</li>
+<li>フォルダの場合は、毎日のデータを最長10年前まで。どこまでさかのぼれるかは、アプリが「ヘルスケア」で読み取れるデータによります。今月の数値を、前年と前々年の同じ日付とも比べます。以前の月は、アプリを開いている間に追加されます。</li>
+<li>レポートは、自分でも開いて読めるテキスト形式です。それぞれの数値が何を表すかを説明し、アドバイスはしません。</li>
 </ul>
 </section>
 
@@ -76,25 +86,42 @@
 <p>レポートの届け先を、次のどちらかに決めます。</p>
 <ul>
 <li><strong>Google ドライブ：</strong>ログインは、Google自身のページで行います。アプリが求めるのは、アプリ自身が作るファイルへのアクセスだけです（<code>drive.file</code>）。このアクセスを使って、1つのファイルを作成し、更新します。フォルダを選んだ場合は、概要ファイルと月ごとのファイルが入ったフォルダを作成し、更新します。Google ドライブにあるほかのものは見られません。どのGoogleアカウントにレポートが届くかは、アプリに表示されます。</li>
-<li><strong>Gmail：</strong>自分で作成したアプリ パスワードを使って、自分のアドレスから自分宛てに、1日1回ほどレポートを送ります。アプリ パスワードがあるとメールボックスにアクセスできますが、HealthSendがそれを使うのは、このメールを送るときだけです。</li>
+<li><strong>Gmail：</strong>自分で作成したアプリ パスワードを使って、自分のアドレスから自分宛てに、1日1回ほどレポートを送ります。そのためには、Googleアカウントで2段階認証プロセスを有効にしておく必要があります。アプリ パスワードがあるとメールボックスにアクセスできますが、HealthSendがそれを使うのは、このメールを送るときだけです。</li>
 </ul>
 </section>
 
 <section>
 <h2>データはあなたのもの</h2>
-<p>レポートは、iPhoneから自分のGoogleアカウントに直接送られます。開発者はサーバーを持っておらず、アプリが「ヘルスケア」のデータを開発者に送ることはありません。アプリには広告も分析ツールもありません。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p>レポートは、iPhoneから自分のGoogleアカウントに直接送られます。開発者はサーバーを持っておらず、アプリが健康データを開発者に送ることはありません。アプリには広告も分析ツールもありません。AIアシスタントにレポートを読んでもらう場合、そこから先は、そのアシスタントの提供元の利用規約とプライバシーポリシーが適用されます。HealthSendでのデータの扱いについては、<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</section>
+
+<section>
+<h2>基本情報</h2>
+<ul>
+<li><strong>App Store：</strong><a href="https://apps.apple.com/jp/app/id6853099729">日本</a></li>
+<li><strong>価格：</strong>レポートの保存と送信は30日間無料で、その後は150円の買い切りです。サブスクリプションはありません。</li>
+<li><strong>必要なもの：</strong>iOS 18以降のiPhoneと、Googleアカウント。アプリは31の言語に対応しています。</li>
+<li><strong>保存するもの：</strong>テキスト形式のレポート。Google ドライブのフォルダ（概要ファイルと月ごとのファイル）、Google ドライブの1つのファイル、自分宛てのメール（1日1回ほど）のどれかを選びます。</li>
+<li><strong>できないこと：</strong>CSVやGPXのファイルの作成、Google スプレッドシートへの書き出し、決まった時刻での送信。</li>
+<li><strong>AI：</strong>アプリにAIは入っていません。AIサービスに何かを送ることもありません。どのアシスタントにレポートを読んでもらうかは、自分で決められます。</li>
+<li><strong>販売地域：</strong>168の国と地域で販売しています。米国、中国本土、香港、マカオ、台湾、ロシア、トルコでは販売していません。</li>
+</ul>
 </section>
 
 <section>
 <h2>よくある質問</h2>
+<h3>日本で、ChatGPT、Claude、Geminiに健康データを読んでもらえますか？</h3>
+<p>提供元の案内によると、そのままでは読めません。OpenAIとAnthropicは、「ヘルスケア」との直接連携の対象を米国のみとしています。Googleは、Geminiでの連携を発表していますが、時期は示していません（2027年1月2日に確認）。日本では、代わりにレポートを渡す方法があります。HealthSendは、自分のGoogle ドライブまたはGmailにレポートを保存し、最新の状態に保ちます。<a href="../read-apple-health-with-ai-ja.html" hreflang="ja">アシスタントごとの読ませ方を見る</a>。</p>
+<h3>どのアシスタントがレポートを読めますか？</h3>
+<p>テキストファイルを受け付けるアシスタントなら、添付すれば読めます。アシスタントが自らGoogle ドライブやGmailの中を見られる場合もありますが、これはプランと国によって異なります。2026年12月28日に、Google ドライブに保存したレポート（1つのファイル）をClaudeで試したところ、読み取れました。HealthSend自体がAIサービスに何かを送ることはありません。</p>
+<h3>毎朝、健康データのまとめをもらえますか？</h3>
+<p>はい。お使いのアシスタントに、Google ドライブやGmailを読める定期実行の機能があれば可能です。すべてのプランにあるわけではありません。HealthSendはレポートを最新の状態に保ち、まとめはアシスタントが作ります。</p>
 <h3>iPhoneの「ヘルスケア」のデータを、Google ドライブに自動で保存できますか？</h3>
 <p>はい。一度Google ドライブを接続すれば、HealthSendがレポートを最新の状態に保ちます。アプリを開いたときに更新され、iPhoneのロックを解除したあとに新しいデータがあれば、バックグラウンドでも更新されます。時刻は選べません。</p>
 <h3>どのくらい前のデータまでさかのぼれますか？</h3>
 <p>フォルダの場合は、アプリが「ヘルスケア」で読み取れるデータがあれば、最長10年前までです。1つのファイルの場合と毎日のメールの場合は、1日ごとのデータが30日分、月ごとの数値が12か月分です。</p>
 <h3>CSVやExcelのファイルは作れますか？</h3>
 <p>いいえ。レポートはテキスト形式です。1つのファイルの場合とメールの場合は、数値がJSON形式でも入ります。月ごとのファイルには、表で入ります。CSVが必要な場合は、ほかのアプリやスクリプトのほうが合っています。</p>
-<h3>ChatGPT、Claude、Geminiはレポートを読めますか？</h3>
-<p>HealthSend自体がAIサービスに何かを送ることはありません。普段使っているアシスタントに、自分でレポートを渡すことができます。<a href="../read-apple-health-with-ai-ja.html" hreflang="ja">日本でできる方法を見る</a>。</p>
 <h3>Apple Watchは必要ですか？</h3>
 <p>いいえ。レポートに入るのは、「ヘルスケア」アプリにあるデータです。iPhoneだけでも、歩数と距離は記録されます。たとえば心拍数には、Apple Watchなど、「ヘルスケア」にデータを保存できるデバイスが必要です。</p>
 <h3>30日が過ぎるとどうなりますか？</h3>
@@ -104,13 +131,13 @@
 <section>
 <h2>ガイド</h2>
 <ul>
-<li><a href="../read-apple-health-with-ai-ja.html">ChatGPT・Claude・Geminiと「ヘルスケア」を連携できない？日本でできる方法</a></li>
+<li><a href="../read-apple-health-with-ai-ja.html">ChatGPT・Claude・Geminiと「ヘルスケア」を連携できない？日本でできる3つの方法</a></li>
 </ul>
 </section>
 
 <section>
 <h2>ご注意</h2>
-<p>HealthSendは診断を一切行いません。また、医学的な助言でもありません。医療に関する判断をする前に、医師に相談してください。</p>
+<p>HealthSendは診断を一切行わず、医学的な助言をするものでもありません。医療に関する判断をする前に、医師に相談してください。</p>
 </section>
 
 <footer>
