@@ -25,3 +25,9 @@ th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); border-radius: 10px; padding: 12px; margin: 0 0 12px; font: 14px/1.5 ui-monospace, Menlo, monospace; }
 h1 + .soft { margin-top: 12px; }
 @media (max-width: 560px) { h1 { font-size: 27px; } table { font-size: 14px; } th, td { padding-right: 8px; } }
+.get { display: inline-block; background: #cf2338; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 14px; }
+.get + .soft { margin-top: -4px; }
+.shots { display: flex; gap: 12px; margin: 20px 0; }
+.shots img { flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 18px; }
+.langs a { margin-right: 10px; white-space: nowrap; }
+@media (max-width: 560px) { .shots { overflow-x: auto; margin: 20px -16px; padding: 0 16px; } .shots img { flex: 0 0 62%; width: 62%; } }
